@@ -6,12 +6,12 @@ const Link = ({ children, href, className, target }: LinkProps) => {
     const textRef = useRef(null);
     const animateRef = useRef<Timeline | null>(null);
 
-    const handleMouseEnter = () => {
+    const handlePointerEnter = () => {
         if (!animateRef.current) return;
-        animateRef.current.restart();
+        animateRef.current.play();
     };
 
-    const handleMouseLeave = () => {
+    const handlePointerLeave = () => {
         if (!animateRef.current) return;
         animateRef.current.reverse();
     };
@@ -20,16 +20,15 @@ const Link = ({ children, href, className, target }: LinkProps) => {
         if (!textRef.current) return;
 
         const { chars } = splitText(textRef.current, { chars: { wrap: 'clip', clone: 'bottom' } });
-        const totalDuration = 350;
 
         animateRef.current = createTimeline({ autoplay: false }).add(
             chars,
             {
                 y: '-100%',
-                duration: totalDuration,
+                duration: 350,
                 ease: 'inOut(5)',
             },
-            stagger(totalDuration / chars.length, { from: 'first' }),
+            stagger(15, { from: 'first' }),
         );
 
         return () => {
@@ -42,12 +41,12 @@ const Link = ({ children, href, className, target }: LinkProps) => {
             href={href}
             target={target}
             className={className}
-            onMouseEnter={handleMouseEnter}
-            onMouseLeave={handleMouseLeave}
+            onPointerEnter={handlePointerEnter}
+            onPointerLeave={handlePointerLeave}
         >
             <span
                 ref={textRef}
-                className='inline-block'
+                className='inline-block will-change-transform'
             >
                 {children}
             </span>

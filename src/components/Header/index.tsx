@@ -25,22 +25,30 @@ const Header = () => {
             lastY.current = scrolled;
         };
 
+        const handleKeydown = (event: KeyboardEvent) => {
+            if (event.key === 'Escape') {
+                setClose(true);
+            }
+        };
+
         const handleResize = () => {
             setMenuOpen(false);
         };
 
         window.addEventListener('scroll', handleScroll);
         window.addEventListener('resize', handleResize);
+        window.addEventListener('keydown', handleKeydown);
         return () => {
             window.removeEventListener('scroll', handleScroll);
             window.removeEventListener('resize', handleResize);
+            window.removeEventListener('keydown', handleKeydown);
         };
     }, []);
 
     return (
         <header
             className={clsx(
-                'fixed z-1 flex h-16 w-full items-center justify-between px-6 transition-transform duration-250 sm:h-20 sm:px-8',
+                'fixed z-1 flex h-16 w-full animate-translate-down items-center justify-between px-6 opacity-0 transition-transform duration-250 sm:h-20 sm:px-8',
                 drop ? 'translate-y-0' : '-translate-y-full',
             )}
             style={{
@@ -48,11 +56,16 @@ const Header = () => {
                 borderBottom: `2px solid hsl(from var(--primary-color) h s l / ${opacity})`,
             }}
         >
-            <img
-                src={Logo}
-                alt='Logo da turma'
-                className='h-8 sm:h-12'
-            />
+            <a
+                href='#'
+                target='_self'
+            >
+                <img
+                    src={Logo}
+                    alt='Logo da turma'
+                    className='h-8 sm:h-12'
+                />
+            </a>
             {isMenuOpen && (
                 <MenuMobile
                     isClose={isClose}

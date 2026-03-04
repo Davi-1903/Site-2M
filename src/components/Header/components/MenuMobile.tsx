@@ -37,7 +37,7 @@ const MenuMobile = ({ isClose, setMenuOpen }: MenuMobileProps) => {
     return (
         <div
             className={clsx(
-                'fixed inset-0 h-screen bg-secundary/25 opacity-0 backdrop-blur-lg',
+                'fixed inset-0 h-screen bg-secundary/25 opacity-0 backdrop-blur-xl',
                 isClose ? 'animate-fade-out' : 'animate-fade-in',
             )}
             onAnimationEnd={handleAnimationEnd}

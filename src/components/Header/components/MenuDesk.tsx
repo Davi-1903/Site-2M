@@ -37,7 +37,7 @@ const MenuDesk = () => {
                         <Link
                             href={link.url}
                             target={link.target}
-                            className='font-primary text-base font-semibold text-primary md:text-lg'
+                            className='font-secundary text-base font-semibold text-primary md:text-lg'
                         >
                             {link.name}
                         </Link>

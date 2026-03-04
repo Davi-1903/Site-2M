@@ -4,7 +4,7 @@
 
 :root {
     --primary-color: #212842;
-    --secundary-color: #f0e7d5;
+    --secundary-color: #f5e6c8;
 }
 
 @theme inline {
@@ -43,6 +43,10 @@
     animation: fade-out 500ms ease forwards;
 }
 
+@utility animate-translate-down {
+    animation: translate-down 2s 250ms ease forwards;
+}
+
 @keyframes fade-in {
     from {
         opacity: 0;
@@ -60,5 +64,17 @@
 
     to {
         opacity: 0;
+    }
+}
+
+@keyframes translate-down {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: none;
+        opacity: 1;
     }
 }
