@@ -1,35 +1,7 @@
-import type { Link as LinkType } from '@/interfaces/Objects';
 import type { MenuMobileProps } from '@/interfaces/Props';
 import clsx from 'clsx';
 
-const links: LinkType[] = [
-    {
-        id: 1,
-        name: 'Sobre',
-        url: '#sobre',
-        target: '_self',
-    },
-    {
-        id: 2,
-        name: 'Apresentações',
-        url: '#apresentacoes',
-        target: '_self',
-    },
-    {
-        id: 3,
-        name: 'Ternos',
-        url: '#ternos',
-        target: '_self',
-    },
-    {
-        id: 4,
-        name: 'Alunos',
-        url: '#alunos',
-        target: '_self',
-    },
-];
-
-const MenuMobile = ({ isClose, setMenuOpen }: MenuMobileProps) => {
+const MenuMobile = ({ links, isClose, setMenuOpen }: MenuMobileProps) => {
     const handleAnimationEnd = () => {
         if (isClose) setMenuOpen(false);
     };

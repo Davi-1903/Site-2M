@@ -1,4 +1,5 @@
 import type { Dispatch, ReactNode, SetStateAction } from 'react';
+import type { Link } from './Objects';
 
 export interface LinkProps {
     children: ReactNode;
@@ -8,8 +9,13 @@ export interface LinkProps {
 }
 
 export interface MenuMobileProps {
+    links: Link[];
     isClose: boolean;
     setMenuOpen: Dispatch<SetStateAction<boolean>>;
+}
+
+export interface MenuDeskProps {
+    links: Link[];
 }
 
 export interface MenuButtonProps {

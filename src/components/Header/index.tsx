@@ -1,9 +1,43 @@
 import { useEffect, useRef, useState } from 'react';
+import type { Link } from '@/interfaces/Objects';
 import MenuButton from './components/MenuButton';
 import MenuDesk from './components/MenuDesk';
+import MenuMobile from './components/MenuMobile';
 import Logo from '../../../public/logo.svg';
 import clsx from 'clsx';
-import MenuMobile from './components/MenuMobile';
+
+const links: Link[] = [
+    {
+        id: 1,
+        name: 'Sobre',
+        url: '#sobre',
+        target: '_self',
+    },
+    {
+        id: 2,
+        name: 'Apresentações',
+        url: '#apresentacoes',
+        target: '_self',
+    },
+    {
+        id: 3,
+        name: 'Ternos',
+        url: '#ternos',
+        target: '_self',
+    },
+    {
+        id: 4,
+        name: 'Alunos',
+        url: '#alunos',
+        target: '_self',
+    },
+    {
+        id: 5,
+        name: 'Contato',
+        url: '#contato',
+        target: '_self',
+    },
+];
 
 const Header = () => {
     const [isClose, setClose] = useState(false);
@@ -68,11 +102,12 @@ const Header = () => {
             </a>
             {isMenuOpen && (
                 <MenuMobile
+                    links={links}
                     isClose={isClose}
                     setMenuOpen={setMenuOpen}
                 />
             )}
-            <MenuDesk />
+            <MenuDesk links={links} />
             <MenuButton
                 isMenuOpen={isMenuOpen}
                 isClose={isClose}
