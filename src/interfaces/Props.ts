@@ -1,6 +1,18 @@
 import type { Dispatch, JSX, ReactNode, SetStateAction } from 'react';
 import type { Link } from './Objects';
 
+export interface AppProps {
+    loadingEnd: boolean;
+}
+
+export interface HeaderProps {
+    loadingEnd: boolean;
+}
+
+export interface WelcomeProps {
+    loadingEnd: boolean;
+}
+
 export interface LinkProps {
     children: ReactNode;
     href: string;
@@ -30,4 +42,9 @@ export interface ArticleProps {
     title: string;
     descriptions: JSX.Element[];
     image: string;
+}
+
+export interface LoadingProps {
+    isReady: boolean;
+    setLoadingEnd: Dispatch<SetStateAction<boolean>>;
 }

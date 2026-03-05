@@ -1,9 +1,15 @@
 import { useEffect, useRef } from 'react';
-import { animate, splitText, stagger } from 'animejs';
+import { splitText, stagger, createTimeline, Timeline } from 'animejs';
+import type { WelcomeProps } from '@/interfaces/Props';
 import Parallax from './components/Parallax';
 
-const Welcome = () => {
+const Welcome = ({ loadingEnd }: WelcomeProps) => {
+    const animationRef = useRef<Timeline | null>(null);
     const textRef = useRef(null);
+
+    useEffect(() => {
+        animationRef.current?.play();
+    }, [loadingEnd]);
 
     useEffect(() => {
         if (!textRef.current) return;
@@ -13,7 +19,7 @@ const Welcome = () => {
         });
         const { chars } = split;
 
-        animate(chars, {
+        animationRef.current = createTimeline({ autoplay: false }).add(chars, {
             y: [{ to: ['100%', '0'] }],
             opacity: [0, 1],
             duration: 750,
@@ -23,6 +29,7 @@ const Welcome = () => {
 
         return () => {
             split.revert();
+            animationRef.current?.cancel();
         };
     }, []);
 

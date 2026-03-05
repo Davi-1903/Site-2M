@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Link } from '@/interfaces/Objects';
+import type { HeaderProps } from '@/interfaces/Props';
 import MenuButton from './components/MenuButton';
 import MenuDesk from './components/MenuDesk';
 import MenuMobile from './components/MenuMobile';
@@ -39,7 +40,7 @@ const links: Link[] = [
     },
 ];
 
-const Header = () => {
+const Header = ({ loadingEnd }: HeaderProps) => {
     const [isClose, setClose] = useState(false);
     const [isMenuOpen, setMenuOpen] = useState(false);
     const [opacity, setOpacity] = useState(0);
@@ -88,8 +89,9 @@ const Header = () => {
     return (
         <header
             className={clsx(
-                'fixed z-1 flex h-16 w-full animate-translate-header items-center justify-between px-6 opacity-0 transition-transform duration-250 sm:h-20 sm:px-8',
+                'fixed z-1 flex h-16 w-full items-center justify-between px-6 opacity-0 transition-transform duration-250 sm:h-20 sm:px-8',
                 drop ? 'translate-y-0' : '-translate-y-full',
+                loadingEnd && 'animate-translate-header',
             )}
             style={{
                 backgroundColor: `hsl(from var(--secundary-color) h s l / ${opacity})`,

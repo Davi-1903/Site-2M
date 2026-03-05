@@ -1,12 +1,13 @@
 import Header from './components/Header';
 import Welcome from './components/Welcome';
+import type { AppProps } from './interfaces/Props';
 
-const App = () => {
+const App = ({ loadingEnd }: AppProps) => {
     return (
         <div className='wrapper'>
-            <Header />
+            <Header loadingEnd={loadingEnd} />
             <main>
-                <Welcome />
+                <Welcome loadingEnd={loadingEnd} />
             </main>
         </div>
     );
