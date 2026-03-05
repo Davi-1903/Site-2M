@@ -1,4 +1,4 @@
-import type { Dispatch, ReactNode, SetStateAction } from 'react';
+import type { Dispatch, JSX, ReactNode, SetStateAction } from 'react';
 import type { Link } from './Objects';
 
 export interface LinkProps {
@@ -23,4 +23,11 @@ export interface MenuButtonProps {
     isClose: boolean;
     setMenuOpen: Dispatch<SetStateAction<boolean>>;
     setClose: Dispatch<SetStateAction<boolean>>;
+}
+
+export interface ArticleProps {
+    id: number;
+    title: string;
+    descriptions: JSX.Element[];
+    image: string;
 }

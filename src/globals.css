@@ -4,7 +4,7 @@
 
 :root {
     --primary-color: #212842;
-    --secundary-color: #f5e6c8;
+    --secundary-color: #ffefce;
 }
 
 @theme inline {
@@ -20,6 +20,11 @@
         margin: 0;
         padding: 0;
         border: 0;
+    }
+
+    *::selection {
+        background-color: var(--primary-color);
+        color: var(--secundary-color);
     }
 
     html {
@@ -43,8 +48,20 @@
     animation: fade-out 500ms ease forwards;
 }
 
-@utility animate-translate-down {
+@utility animate-translate-header {
     animation: translate-down 2s 250ms ease forwards;
+}
+
+@utility animate-translate-left {
+    animation: translate-left 2s ease forwards;
+}
+
+@utility animate-translate-right {
+    animation: translate-right 2s ease forwards;
+}
+
+@utility animate-translate-down {
+    animation: translate-down 2s ease forwards;
 }
 
 @keyframes fade-in {
@@ -64,6 +81,30 @@
 
     to {
         opacity: 0;
+    }
+}
+
+@keyframes translate-left {
+    from {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: none;
+        opacity: 1;
+    }
+}
+
+@keyframes translate-right {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: none;
+        opacity: 1;
     }
 }
 

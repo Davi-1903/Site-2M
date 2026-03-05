@@ -28,7 +28,7 @@ const Link = ({ children, href, className, target }: LinkProps) => {
                 duration: 350,
                 ease: 'inOut(5)',
             },
-            stagger(15, { from: 'first' }),
+            stagger(15, { start: 0 }),
         );
 
         return () => {

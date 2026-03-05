@@ -8,9 +8,10 @@ const Welcome = () => {
     useEffect(() => {
         if (!textRef.current) return;
 
-        const { chars } = splitText(textRef.current, {
+        const split = splitText(textRef.current, {
             chars: true,
         });
+        const { chars } = split;
 
         animate(chars, {
             y: [{ to: ['100%', '0'] }],
@@ -19,6 +20,10 @@ const Welcome = () => {
             ease: 'out(3)',
             delay: stagger(100),
         });
+
+        return () => {
+            split.revert();
+        };
     }, []);
 
     return (

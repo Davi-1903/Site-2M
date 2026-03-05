@@ -55,8 +55,11 @@ const Header = () => {
         const handleScroll = () => {
             const scrolled = window.scrollY;
             setDrop(scrolled < lastY.current);
-            setOpacity(Math.max(0, Math.min(scrolled / window.innerHeight, 1)));
             lastY.current = scrolled;
+        };
+
+        const handleOpacity = () => {
+            setOpacity(Math.max(0, Math.min(window.scrollY / window.innerHeight, 1)));
         };
 
         const handleKeydown = (event: KeyboardEvent) => {
@@ -69,11 +72,14 @@ const Header = () => {
             setMenuOpen(false);
         };
 
+        handleOpacity();
         window.addEventListener('scroll', handleScroll);
+        window.addEventListener('scroll', handleOpacity);
         window.addEventListener('resize', handleResize);
         window.addEventListener('keydown', handleKeydown);
         return () => {
             window.removeEventListener('scroll', handleScroll);
+            window.removeEventListener('scroll', handleOpacity);
             window.removeEventListener('resize', handleResize);
             window.removeEventListener('keydown', handleKeydown);
         };
@@ -82,7 +88,7 @@ const Header = () => {
     return (
         <header
             className={clsx(
-                'fixed z-1 flex h-16 w-full animate-translate-down items-center justify-between px-6 opacity-0 transition-transform duration-250 sm:h-20 sm:px-8',
+                'fixed z-1 flex h-16 w-full animate-translate-header items-center justify-between px-6 opacity-0 transition-transform duration-250 sm:h-20 sm:px-8',
                 drop ? 'translate-y-0' : '-translate-y-full',
             )}
             style={{
