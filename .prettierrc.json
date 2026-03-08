@@ -6,6 +6,6 @@
     "arrowParens": "avoid",
     "printWidth": 120,
     "tailwindStylesheet": "./src/globals.css",
-    "tailwindFunctions": ["clsx"],
+    "tailwindFunctions": ["clsx", "cloneElement"],
     "plugins": ["prettier-plugin-tailwindcss"]
 }

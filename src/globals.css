@@ -10,8 +10,14 @@
 @theme inline {
     --font-primary: 'Chivo Mono';
     --font-secundary: 'Roboto';
-    --color-primary: var(--primary-color);
-    --color-secundary: var(--secundary-color);
+
+    --color-primary-50: hsl(from var(--primary-color) h s calc(l + 10));
+    --color-primary-100: hsl(from var(--primary-color) h s l);
+    --color-primary-200: hsl(from var(--primary-color) h s calc(l - 10));
+
+    --color-secundary-50: hsl(from var(--secundary-color) h s calc(l + 10));
+    --color-secundary-100: hsl(from var(--secundary-color) h s l);
+    --color-secundary-200: hsl(from var(--secundary-color) h s calc(l - 10));
 }
 
 @layer base {

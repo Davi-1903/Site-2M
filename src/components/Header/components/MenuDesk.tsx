@@ -10,7 +10,7 @@ const MenuDesk = ({ links }: MenuDeskProps) => {
                         <Link
                             href={link.url}
                             target={link.target}
-                            className='font-secundary text-base font-semibold text-primary md:text-lg'
+                            className='font-secundary text-base font-semibold text-primary-100 md:text-lg'
                         >
                             {link.name}
                         </Link>

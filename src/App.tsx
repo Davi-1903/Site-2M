@@ -1,3 +1,4 @@
+import Footer from './components/Footer';
 import Header from './components/Header';
 import Welcome from './components/Welcome';
 import type { AppProps } from './interfaces/Props';
@@ -9,6 +10,7 @@ const App = ({ loadingEnd }: AppProps) => {
             <main>
                 <Welcome loadingEnd={loadingEnd} />
             </main>
+            <Footer />
         </div>
     );
 };

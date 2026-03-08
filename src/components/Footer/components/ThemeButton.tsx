@@ -1,0 +1,57 @@
+import { useState } from 'react';
+import { IconDeviceDesktop, IconMoon, IconSun } from '@tabler/icons-react';
+import type { Theme } from '@/interfaces/Objects';
+import clsx from 'clsx';
+
+const ThemeButton = () => {
+    const [theme, setTheme] = useState<Theme>('system'); // Improvisado
+
+    const getLeft = (theme: Theme) => {
+        if (theme === 'light') return 'left-1/30';
+        if (theme === 'dark') return 'left-11/30';
+        return 'left-21/30';
+    };
+
+    return (
+        <div className='relative col-start-1 h-fit w-fit rounded-xl border-2 border-primary-100 not-sm:ml-auto'>
+            <div
+                className={clsx(
+                    'absolute top-1/10 aspect-square h-4/5 rounded-md bg-primary-100 transition-all duration-350 ease-[cubic-bezier(0.75,0,0.75,1.4)]',
+                    getLeft(theme),
+                )}
+            ></div>
+            <button className='relative box-content inline p-2'>
+                <IconSun
+                    size={24}
+                    className={clsx(
+                        'transition-colors duration-750',
+                        theme === 'light' ? 'stroke-secundary-100' : 'stroke-primary-100',
+                    )}
+                    onClick={() => setTheme('light')}
+                />
+            </button>
+            <button className='relative box-content inline p-2'>
+                <IconMoon
+                    size={24}
+                    className={clsx(
+                        'transition-colors duration-750',
+                        theme === 'dark' ? 'stroke-secundary-100' : 'stroke-primary-100',
+                    )}
+                    onClick={() => setTheme('dark')}
+                />
+            </button>
+            <button className='relative box-content inline p-2'>
+                <IconDeviceDesktop
+                    size={24}
+                    className={clsx(
+                        'transition-colors duration-750',
+                        theme === 'system' ? 'stroke-secundary-100' : 'stroke-primary-100',
+                    )}
+                    onClick={() => setTheme('system')}
+                />
+            </button>
+        </div>
+    );
+};
+
+export default ThemeButton;

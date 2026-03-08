@@ -1,3 +1,5 @@
+export type Theme = 'dark' | 'light' | 'system';
+
 export interface Link {
     id: number;
     name: string;

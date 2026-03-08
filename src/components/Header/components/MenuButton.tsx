@@ -14,13 +14,13 @@ const MenuButton = ({ isMenuOpen, isClose, setMenuOpen, setClose }: MenuButtonPr
         >
             <div
                 className={clsx(
-                    'absolute h-1/10 w-4/5 rounded-full bg-primary transition-all duration-500',
+                    'absolute h-1/10 w-4/5 rounded-full bg-primary-100 transition-all duration-500',
                     isMenuOpen && !isClose ? 'top-1/2 left-1/2 -translate-1/2 rotate-225' : 'top-3/10 left-1/10',
                 )}
             ></div>
             <div
                 className={clsx(
-                    'absolute h-1/10 w-3/5 rounded-full bg-primary transition-all duration-500',
+                    'absolute h-1/10 w-3/5 rounded-full bg-primary-100 transition-all duration-500',
                     isMenuOpen && !isClose
                         ? 'right-1/2 bottom-1/2 w-4/5 translate-1/2 -rotate-225'
                         : 'right-1/10 bottom-3/10 w-3/5',

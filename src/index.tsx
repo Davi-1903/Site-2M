@@ -9,6 +9,10 @@ const Root = () => {
     const [loadingEnd, setLoadingEnd] = useState(false);
     const [isReady, setReady] = useState(false);
 
+    useEffect(() => {
+        document.body.style.overflowY = !loadingEnd ? 'hidden' : 'auto';
+    }, [loadingEnd]);
+
     return (
         <>
             <StrictMode>

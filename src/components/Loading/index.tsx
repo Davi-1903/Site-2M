@@ -30,7 +30,7 @@ const Loading = ({ isReady, setLoadingEnd }: LoadingProps) => {
     return (
         <div
             className={clsx(
-                'fixed inset-0 z-2 grid place-items-center bg-secundary transition-all duration-1000',
+                'fixed inset-0 z-2 grid place-items-center bg-secundary-100 transition-all duration-1000',
                 isReady && pulsing && '-translate-y-full opacity-0',
             )}
             onTransitionEnd={handleTransitionEnd}
@@ -47,10 +47,11 @@ const Loading = ({ isReady, setLoadingEnd }: LoadingProps) => {
                 <g
                     id='layer1'
                     ref={logoRef}
-                    className={clsx(
-                        'stroke-primary stroke-1',
-                        pulsing ? 'animate-pulse fill-primary' : 'animate-loading fill-transparent',
-                    )}
+                    style={{
+                        stroke: 'var(--primary-color)',
+                        strokeWidth: 1,
+                    }}
+                    className={pulsing ? 'animate-pulse fill-primary-100' : 'animate-loading fill-transparent'}
                     transform='translate(-24.95455,-32.706267)'
                     onAnimationEnd={() => setPulsing(true)}
                 >

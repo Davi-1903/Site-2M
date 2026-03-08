@@ -4,14 +4,14 @@ import type { HeaderProps } from '@/interfaces/Props';
 import MenuButton from './components/MenuButton';
 import MenuDesk from './components/MenuDesk';
 import MenuMobile from './components/MenuMobile';
-import Logo from '../../../public/logo.svg';
+import Logo from '../../../public/logo-header.svg';
 import clsx from 'clsx';
 
 const links: Link[] = [
     {
         id: 1,
         name: 'Sobre',
-        url: '#sobre',
+        url: '#about',
         target: '_self',
     },
     {
@@ -89,7 +89,7 @@ const Header = ({ loadingEnd }: HeaderProps) => {
     return (
         <header
             className={clsx(
-                'fixed z-1 flex h-16 w-full items-center justify-between px-6 opacity-0 transition-transform duration-250 sm:h-20 sm:px-8',
+                'fixed z-1 w-full opacity-0 transition-transform duration-250',
                 drop ? 'translate-y-0' : '-translate-y-full',
                 loadingEnd && 'animate-translate-header',
             )}
@@ -98,30 +98,32 @@ const Header = ({ loadingEnd }: HeaderProps) => {
                 borderBottom: `2px solid hsl(from var(--primary-color) h s l / ${opacity})`,
             }}
         >
-            <a
-                href='#'
-                target='_self'
-            >
-                <img
-                    src={Logo}
-                    alt='Logo da turma'
-                    className='h-8 sm:h-12'
-                />
-            </a>
-            {isMenuOpen && (
-                <MenuMobile
-                    links={links}
+            <div className='mx-auto flex h-16 w-full max-w-400 items-center justify-between px-6 sm:h-20 sm:px-8'>
+                <a
+                    href='#'
+                    target='_self'
+                >
+                    <img
+                        src={Logo}
+                        alt='Logo da turma'
+                        className='h-8 sm:h-12'
+                    />
+                </a>
+                {isMenuOpen && (
+                    <MenuMobile
+                        links={links}
+                        isClose={isClose}
+                        setMenuOpen={setMenuOpen}
+                    />
+                )}
+                <MenuDesk links={links} />
+                <MenuButton
+                    isMenuOpen={isMenuOpen}
                     isClose={isClose}
                     setMenuOpen={setMenuOpen}
+                    setClose={setClose}
                 />
-            )}
-            <MenuDesk links={links} />
-            <MenuButton
-                isMenuOpen={isMenuOpen}
-                isClose={isClose}
-                setMenuOpen={setMenuOpen}
-                setClose={setClose}
-            />
+            </div>
         </header>
     );
 };

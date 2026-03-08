@@ -8,24 +8,24 @@ const Welcome = ({ loadingEnd }: WelcomeProps) => {
     const textRef = useRef(null);
 
     useEffect(() => {
-        animationRef.current?.play();
+        if (loadingEnd) animationRef.current?.play();
     }, [loadingEnd]);
 
     useEffect(() => {
         if (!textRef.current) return;
 
-        const split = splitText(textRef.current, {
-            chars: true,
-        });
-        const { chars } = split;
+        const split = splitText(textRef.current, { chars: true });
 
-        animationRef.current = createTimeline({ autoplay: false }).add(chars, {
-            y: [{ to: ['100%', '0'] }],
-            opacity: [0, 1],
-            duration: 750,
-            ease: 'out(3)',
-            delay: stagger(100),
-        });
+        animationRef.current = createTimeline({ autoplay: false }).add(
+            split.chars,
+            {
+                y: [{ to: ['100%', '0'] }],
+                opacity: [0, 1],
+                duration: 1250,
+                ease: 'inOutBack(3)',
+            },
+            stagger(75, { start: 0 }),
+        );
 
         return () => {
             split.revert();
@@ -41,7 +41,7 @@ const Welcome = ({ loadingEnd }: WelcomeProps) => {
             <Parallax />
             <h1
                 ref={textRef}
-                className='font-primary text-5xl font-bold text-primary md:text-7xl'
+                className='font-primary text-5xl font-bold text-primary-100 md:text-7xl'
             >
                 InfoWeb 2M
             </h1>
