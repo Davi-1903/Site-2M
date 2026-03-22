@@ -1,4 +1,6 @@
 import Article from './components/Article';
+import Info from '@/assets/about/Info.webp';
+import Campus from '@/assets/about/campus.webp';
 
 const About = () => {
     const informations = [
@@ -7,42 +9,56 @@ const About = () => {
             title: 'Turma 2M',
             descriptions: [
                 <p>
-                    Somos a turma de informática para internet 4º ano, turma <strong>2M</strong>. Estamos no nosso 4º e
-                    último ano de ensino médio.
+                    Somos a <strong>Turma 2M</strong> de Informática para Internet. Atualmente, estamos no nosso{' '}
+                    <strong>4º e último ano</strong> de ensino médio, o que significa que já sabemos debugar códigos,
+                    mas ainda estamos tentando debugar nossas próprias vidas antes da formatura.
                 </p>,
                 <p>
-                    A nossa jornada teve inicio em <strong>2023</strong>. Atualmente somos <strong>29</strong> alunos
+                    Nossa jornada começou em <strong>2023</strong> e hoje somos <strong>29 sobreviventes</strong>. Já
+                    passamos por desafios épicos entre trabalhos, apresentações, eventos e professores que testaram
+                    nossa sanidade... Mas cá estamos, inteiros (ou quase isso), provando que o que não mata a gente,
+                    vira <strong>commit</strong> no GitHub.
                 </p>,
             ],
             image: '...',
         },
         {
             id: 2,
-            title: 'Informática para internet',
+            title: 'Informática para Internet',
             descriptions: [
                 <p>
-                    No curso de <strong>informática para internet</strong> o estudante aprende a desenvolver programas
-                    de computador voltados para internet. Utilizando ferramentas para o desenvolvimento de sistemas, o
-                    profissional da área pode criar interfaces e aplicativos empregados no comércio e markting
-                    eletrônico, e desenvolver a fazer a manutenção de sites e portais para internet e intranet.
+                    No curso de <strong>Informática para Internet</strong>, o estudante aprende a desenvolver sistemas e
+                    aplicativos que mantêm o mundo girando (e o Wi-Fi chorando). Criamos interfaces para comércio
+                    eletrônico, marketing e portais de internet, tudo isso enquanto tentamos descobrir por que o layout
+                    que estava lindo no <strong>Chrome</strong> decidiu explodir no <strong>Safari</strong>.
                 </p>,
                 <p>
-                    O técnico em informática tem um amplo campo de atuação. O profissional pode trabalhar em empresas de
-                    desenvolvimento de sites para internet, softwares e jogos para computadores, indústrias,
-                    consultorias e agências de publicidade e propaganda.
+                    O campo de atuação é mais amplo que a fila do refeitório: dá para trabalhar com softwares, jogos,
+                    indústrias e agências de publicidade. Basicamente, o técnico em informática é aquele profissional
+                    versátil que resolve problemas que as pessoas nem sabiam que tinham, de uma forma que elas{' '}
+                    <strong>com certeza</strong> não entenderiam.
                 </p>,
             ],
-            image: '...',
+            image: Info,
         },
         {
             id: 3,
             title: 'Campus Caicó',
             descriptions: [
                 <p>
-                    Nossa turma estuda no <strong>IFRN</strong> - campus Caicó.
+                    Localizado no bairro Nova Caicó e inaugurado em <strong>2009</strong>, o campus é um gigante de 59
+                    mil m² que atende cerca de 30 municípios da região. É o ponto de encontro entre a tradição têxtil do
+                    Seridó e a modernidade tecnológica, oferecendo desde <strong>Eletrotécnica</strong> até{' '}
+                    <strong>Design de Moda</strong> para mais de mil alunos regulares.
+                </p>,
+                <p>
+                    Com foco na formação de cidadãos críticos (e resilientes ao sol do sertão), o IFRN Caicó investe
+                    pesado em infraestrutura para que a gente possa desenvolver nossas habilidades. É o lugar onde a
+                    teoria encontra a prática e onde nós, da informática, tentamos não "crashar" o sistema enquanto
+                    buscamos transformar a realidade social e política ao nosso redor.
                 </p>,
             ],
-            image: '...',
+            image: Campus,
         },
     ];
 
