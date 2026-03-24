@@ -114,6 +114,7 @@ const Header = ({ loadingEnd }: HeaderProps) => {
                         links={links}
                         isClose={isClose}
                         setMenuOpen={setMenuOpen}
+                        setClose={setClose}
                     />
                 )}
                 <MenuDesk links={links} />

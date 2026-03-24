@@ -24,6 +24,7 @@ export interface MenuMobileProps {
     links: Link[];
     isClose: boolean;
     setMenuOpen: Dispatch<SetStateAction<boolean>>;
+    setClose: Dispatch<SetStateAction<boolean>>;
 }
 
 export interface MenuDeskProps {
@@ -41,6 +42,13 @@ export interface ArticleProps {
     id: number;
     title: string;
     descriptions: JSX.Element[];
+    image: string;
+}
+
+export interface PresentationProps {
+    title: string;
+    date: string;
+    description: string;
     image: string;
 }
 
