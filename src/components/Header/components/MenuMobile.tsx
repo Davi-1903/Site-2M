@@ -21,7 +21,7 @@ const MenuMobile = ({ links, isClose, setMenuOpen, setClose }: MenuMobileProps) 
                             <a
                                 href={link.url}
                                 target={link.target}
-                                className='block overflow-hidden rounded-md px-4 py-2 font-primary text-3xl font-semibold text-ellipsis text-primary-100 transition-colors duration-100 hover:bg-primary-100/15'
+                                className='block cursor-pointer overflow-hidden rounded-md px-4 py-2 font-primary text-3xl font-semibold text-ellipsis text-primary-100 transition-colors duration-100 hover:bg-primary-100/15'
                                 onClick={() => setClose(true)}
                             >
                                 {link.name}

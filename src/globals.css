@@ -5,6 +5,16 @@
 :root {
     --primary-color: #212842;
     --secundary-color: #ffefce;
+    --cursor-default: url('../public/cursors/cursor-default-light.svg'), auto;
+    --cursor-pointer: url('../public/cursors/cursor-pointer-light.svg') 3 0, pointer;
+}
+
+@theme inline {
+    --font-primary: var(--font-primary);
+    --font-secundary: var(--font-secundary);
+    --font-title: var(--font-title);
+    --color-first: var(--first-color);
+    --color-secund: var(--secund-color);
 }
 
 @theme inline {
@@ -18,6 +28,8 @@
     --color-secundary-50: hsl(from var(--secundary-color) h s calc(l + 10));
     --color-secundary-100: hsl(from var(--secundary-color) h s l);
     --color-secundary-200: hsl(from var(--secundary-color) h s calc(l - 10));
+
+    --cursor-pointer: var(--cursor-pointer);
 }
 
 @layer base {
@@ -35,6 +47,7 @@
 
     html {
         scroll-behavior: smooth;
+        cursor: var(--cursor-default);
     }
 
     @supports (-webkit-touch-callout: none) {
