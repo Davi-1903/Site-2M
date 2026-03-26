@@ -1,6 +1,7 @@
 import { memo, useEffect, useRef, useState } from 'react';
 import Presentation from './components/Presentation';
 import Peca from '@/assets/presentations/peca.webp';
+import Danca from '@/assets/presentations/danca.webp';
 
 const presentations = [
     {
@@ -22,10 +23,10 @@ const presentations = [
         date: '02/09/2024',
         description: [
             <p>
-                No nosso <strong>2º ano</strong> fizemos uma peça de teatro. Tivemos cerca de 6 meses para criar a
-                apresentação do absolute <strong>0</strong>, desde roteiro, locação e figurino. A nossa peça se chama{' '}
-                <strong>O silêncio de Grita</strong>, uma peça para a conscientização acerta da violência contra a
-                mulher e combater ditados como "Em briga de marido e mulher não se mete a colher"...
+                No nosso <strong>2º ano</strong> criamos uma peça do absoluto <strong>0</strong>, desde roteiro, locação
+                e figurino. A nossa peça se chama <strong>O silêncio de Grita</strong>, uma peça para a conscientização
+                acerca da violência contra a mulher e combater ditados como "Em briga de marido e mulher não se mete a
+                colher"...
             </p>,
         ],
         image: Peca,
@@ -33,15 +34,16 @@ const presentations = [
     {
         id: 3,
         title: 'Apresentação de Dança',
-        date: '03/03/03',
+        date: '18/02/2025',
         description: [
             <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio impedit numquam reprehenderit nostrum sunt
-                expedita enim optio. Distinctio placeat reprehenderit similique non reiciendis molestiae velit, unde
-                mollitia. Ducimus, at illum.
+                Ainda no nosso <strong>2º ano</strong> tivemos uma apresentação de dança. Tínhamos que representar
+                ritmos brasileiros, escolhemos <strong>Funk</strong>, <strong>Carimbó</strong> e{' '}
+                <strong>Quadrilha</strong>. Depois de muito ensaio e o dobro de dor de cabeça, nos apresentamos e
+                concluimos assim nossas apresentações no <strong>IFRN</strong>.
             </p>,
         ],
-        image: '...',
+        image: Danca,
     },
 ];
 

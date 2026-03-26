@@ -55,11 +55,11 @@ const Article = ({ title, descriptions, image }: ArticleProps) => {
     return (
         <article
             ref={articleRef}
-            className='group flex flex-wrap items-center justify-center gap-4 not-last:mb-24 odd:flex-row-reverse md:gap-16 not-last:md:mb-36'
+            className='group mx-auto flex max-w-640 flex-wrap items-center justify-center gap-4 not-last:mb-24 odd:flex-row-reverse md:gap-16 not-last:md:mb-36'
         >
             <div
                 className={clsx(
-                    'max-w-150 flex-1 basis-sm opacity-0',
+                    'flex-1 basis-sm opacity-0',
                     animation && 'group-odd:animate-translate-right group-even:animate-translate-left',
                 )}
             >

@@ -24,7 +24,7 @@ const Welcome = ({ loadingEnd }: WelcomeProps) => {
                 duration: 1250,
                 ease: 'inOutBack(3)',
             },
-            stagger(75, { start: 0 }),
+            stagger(75, { start: 0, from: 'center' }),
         );
 
         return () => {
