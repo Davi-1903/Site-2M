@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { PresentationProps } from '@/interfaces/Props';
+import Date from './Date';
 import clsx from 'clsx';
 
 const Presentation = ({ title, date, description, image }: PresentationProps) => {
@@ -30,9 +31,10 @@ const Presentation = ({ title, date, description, image }: PresentationProps) =>
             ref={articleRef}
             className='relative basis-md'
         >
-            <span className='absolute -top-11.5 left-1/2 -translate-x-1/2 bg-linear-[90deg,transparent,var(--color-secundary-100)_20%,var(--color-secundary-100)_80%,transparent] px-12 font-primary font-bold text-primary-100'>
-                {date}
-            </span>
+            <Date
+                date={date}
+                animation={animation}
+            />
             <h2
                 className={clsx(
                     'mb-4 text-center font-primary text-2xl font-bold text-primary-100 transition-all duration-750 ease-out',

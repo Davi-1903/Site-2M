@@ -52,6 +52,11 @@ export interface PresentationProps {
     image: string;
 }
 
+export interface DateProps {
+    date: string;
+    animation: boolean;
+}
+
 export interface LoadingProps {
     isReady: boolean;
     setLoadingEnd: Dispatch<SetStateAction<boolean>>;
