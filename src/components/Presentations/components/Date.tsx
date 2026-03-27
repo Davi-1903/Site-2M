@@ -19,7 +19,7 @@ const Date = ({ date, animation }: DateProps) => {
         animationRef.current = animate(split.chars, {
             y: { to: ['100%', '0'] },
             opacity: [0, 1],
-            duration: 500,
+            duration: 750,
             ease: 'inOutBack(2)',
             delay: stagger(50, { start: 0, from: 'center' }),
             autoplay: false,

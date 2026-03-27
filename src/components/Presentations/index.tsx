@@ -10,9 +10,10 @@ const presentations = [
         date: '01/01/01',
         description: [
             <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio impedit numquam reprehenderit nostrum sunt
-                expedita enim optio. Distinctio placeat reprehenderit similique non reiciendis molestiae velit, unde
-                mollitia. Ducimus, at illum.
+                A nossa primeira apresentação no <strong>IFRN</strong> foi no <strong>1º ano</strong>, quando no
+                festival de ginástica e dança fizemos apresentações de ginástica sobre filmes. Tivemos piratas com{' '}
+                <strong>Piratas do Caribe</strong>, dançarinos a cantores com <strong>Sing</strong> e princesas e gênios
+                com <strong>Aladin</strong>.
             </p>,
         ],
         image: '...',
