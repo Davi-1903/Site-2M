@@ -20,7 +20,7 @@ const ThemeButton = () => {
                     getLeft(theme),
                 )}
             ></div>
-            <button className='relative box-content inline p-2'>
+            <button className='relative box-content inline cursor-default p-2'>
                 <IconSun
                     size={24}
                     className={clsx(
@@ -30,7 +30,7 @@ const ThemeButton = () => {
                     onClick={() => setTheme('light')}
                 />
             </button>
-            <button className='relative box-content inline p-2'>
+            <button className='relative box-content inline cursor-default p-2'>
                 <IconMoon
                     size={24}
                     className={clsx(
@@ -40,7 +40,7 @@ const ThemeButton = () => {
                     onClick={() => setTheme('dark')}
                 />
             </button>
-            <button className='relative box-content inline p-2'>
+            <button className='relative box-content inline cursor-default p-2'>
                 <IconDeviceDesktop
                     size={24}
                     className={clsx(

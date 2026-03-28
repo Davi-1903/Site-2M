@@ -102,6 +102,7 @@ const Header = ({ loadingEnd }: HeaderProps) => {
                 <a
                     href='#'
                     target='_self'
+                    className='cursor-pointer'
                 >
                     <img
                         src={Logo}

@@ -29,6 +29,7 @@
     --color-secundary-100: hsl(from var(--secundary-color) h s l);
     --color-secundary-200: hsl(from var(--secundary-color) h s calc(l - 10));
 
+    --cursor-default: var(--cursor-default);
     --cursor-pointer: var(--cursor-pointer);
 }
 
