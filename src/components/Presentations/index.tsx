@@ -49,12 +49,22 @@ const presentations = [
 ];
 
 const Presentations = () => {
-    const [scroll, setScroll] = useState(-window.innerWidth);
+    const [scroll, setScroll] = useState(-getStartPosition());
     const presentationRef = useRef<HTMLElement | null>(null);
 
+    function getStartPosition(): number {
+        const width = window.innerWidth;
+        if (width < 768) return 0; // 768px = `md` do Tailwind
+        return width;
+    }
+
     useEffect(() => {
+        const resetScroll = () => {
+            if (window.innerWidth < 768) setScroll(0);
+        };
+
         const handleScroll = () => {
-            if (!presentationRef.current) return;
+            if (!presentationRef.current || window.innerWidth < 768) return;
 
             const newScroll =
                 window.scrollY - (presentationRef.current.offsetTop - window.innerHeight) - window.innerWidth;
@@ -62,28 +72,32 @@ const Presentations = () => {
         };
 
         window.addEventListener('scroll', handleScroll);
-        return () => window.addEventListener('scroll', handleScroll);
+        window.addEventListener('resize', resetScroll);
+        return () => {
+            window.removeEventListener('scroll', handleScroll);
+            window.removeEventListener('resize', resetScroll);
+        };
     }, []);
 
     return (
         <section
             ref={presentationRef}
             id='apresentacoes'
-            className='relative h-[calc(100vh+150vw)] overflow-x-clip bg-secundary-100'
+            className='relative overflow-x-clip bg-secundary-100 md:h-[calc(100vh+150vw)]'
         >
             <div
-                className='sticky top-0 h-screen w-[200vw] px-16 py-32 transition-transform ease-[cubic-bezier(0.6,0.7.0,0.6,1)]'
+                className='sticky top-0 w-screen px-6 pt-12 pb-32 transition-transform ease-[cubic-bezier(0.6,0.7.0,0.6,1)] sm:px-12 sm:pt-24 md:h-screen md:w-[200vw] md:px-16 md:py-32'
                 style={{
                     transform: `translateX(${-scroll}px)`,
                 }}
             >
                 <hr
-                    className='h-0.5 w-0 bg-linear-to-r from-transparent to-primary-100 to-15% transition-all ease-[cubic-bezier(0.6,0.7,0.6,1)]'
+                    className='hidden h-0.5 w-0 bg-linear-to-r from-transparent to-primary-100 to-15% transition-all ease-[cubic-bezier(0.6,0.7,0.6,1)] md:block'
                     style={{
                         width: `${Math.max(0, scroll + window.innerWidth / 2)}px`,
                     }}
                 />
-                <div className='mt-8 flex h-[calc(100%-2rem)] w-full justify-evenly gap-16'>
+                <div className='mt-8 flex h-[calc(100%-2rem)] w-full flex-col justify-evenly gap-32 md:flex-row md:gap-16'>
                     {presentations.map(presentation => (
                         <Presentation
                             key={presentation.id}

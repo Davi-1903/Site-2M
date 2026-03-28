@@ -33,7 +33,7 @@ const Date = ({ date, animation }: DateProps) => {
     return (
         <span
             ref={dateRef}
-            className='absolute -top-11.25 left-1/2 -translate-x-1/2 bg-linear-[90deg,transparent,var(--color-secundary-100)_20%,var(--color-secundary-100)_80%,transparent] px-12 font-primary font-bold text-primary-100'
+            className='absolute -top-11.25 left-1/2 -translate-x-1/2 bg-linear-[90deg,transparent,var(--color-secundary-100)_20%,var(--color-secundary-100)_80%,transparent] px-12 font-primary font-bold text-nowrap text-primary-100'
         >
             {date}
         </span>
