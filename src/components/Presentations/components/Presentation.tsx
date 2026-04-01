@@ -3,7 +3,7 @@ import type { PresentationProps } from '@/interfaces/Props';
 import Date from './Date';
 import clsx from 'clsx';
 
-const Presentation = ({ title, date, description, image }: PresentationProps) => {
+const Presentation = ({ title, date, descriptions, image }: PresentationProps) => {
     const articleRef = useRef<HTMLDivElement | null>(null);
     const [animation, setAnimation] = useState(false);
 
@@ -51,14 +51,16 @@ const Presentation = ({ title, date, description, image }: PresentationProps) =>
                     animation ? 'translate-y-0 opacity-100' : 'translate-y-25 opacity-0',
                 )}
             />
-            <p
+            <div
                 className={clsx(
                     'mt-2 text-justify indent-12 font-secundary text-lg text-primary-100 transition-all duration-750 ease-out',
                     animation ? 'translate-y-0 opacity-100' : 'translate-y-25 opacity-0',
                 )}
             >
-                {description}
-            </p>
+                {descriptions.map((description, idx) => (
+                    <p key={idx}>{description}</p>
+                ))}
+            </div>
         </article>
     );
 };

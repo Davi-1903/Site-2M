@@ -8,13 +8,13 @@ const presentations = [
         id: 1,
         title: 'Apresentação de Ginástica',
         date: '01/01/01',
-        description: [
-            <p>
+        descriptions: [
+            <span>
                 A nossa primeira apresentação no <strong>IFRN</strong> foi no <strong>1º ano</strong>, quando no
                 festival de ginástica e dança fizemos apresentações de ginástica sobre filmes. Tivemos piratas com{' '}
                 <strong>Piratas do Caribe</strong>, dançarinos a cantores com <strong>Sing</strong> e princesas e gênios
                 com <strong>Aladin</strong>.
-            </p>,
+            </span>,
         ],
         image: '...',
     },
@@ -22,13 +22,13 @@ const presentations = [
         id: 2,
         title: 'Peça de teatro',
         date: '02/09/2024',
-        description: [
-            <p>
+        descriptions: [
+            <span>
                 No nosso <strong>2º ano</strong> criamos uma peça do absoluto <strong>0</strong>, desde roteiro, locação
                 e figurino. A nossa peça se chama <strong>O silêncio de Grita</strong>, uma peça para a conscientização
                 acerca da violência contra a mulher e combater ditados como "Em briga de marido e mulher não se mete a
                 colher"...
-            </p>,
+            </span>,
         ],
         image: Peca,
     },
@@ -36,13 +36,13 @@ const presentations = [
         id: 3,
         title: 'Apresentação de Dança',
         date: '18/02/2025',
-        description: [
-            <p>
+        descriptions: [
+            <span>
                 Ainda no nosso <strong>2º ano</strong> tivemos uma apresentação de dança. Tínhamos que representar
                 ritmos brasileiros, escolhemos <strong>Funk</strong>, <strong>Carimbó</strong> e{' '}
                 <strong>Quadrilha</strong>. Depois de muito ensaio e o dobro de dor de cabeça, nos apresentamos e
                 concluimos assim nossas apresentações no <strong>IFRN</strong>.
-            </p>,
+            </span>,
         ],
         image: Danca,
     },

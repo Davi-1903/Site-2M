@@ -48,7 +48,7 @@ export interface ArticleProps {
 export interface PresentationProps {
     title: string;
     date: string;
-    description: ReactNode[];
+    descriptions: ReactNode[];
     image: string;
 }
 
