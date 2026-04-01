@@ -17,7 +17,10 @@ const Footer = () => {
                     target='_blank'
                     className='col-start-2'
                 >
-                    <button className='group relative cursor-pointer rounded-xl border-2 border-primary-100 p-2 transition-colors duration-300 hover:bg-primary-100'>
+                    <button
+                        className='group relative cursor-pointer rounded-xl border-2 border-primary-100 p-2 transition-colors duration-300 hover:bg-primary-100'
+                        aria-label='Ver projeto no Github'
+                    >
                         <IconBrandGithub
                             size={24}
                             className='relative stroke-primary-100 transition-colors duration-300 group-hover:stroke-secundary-100'

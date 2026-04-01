@@ -11,6 +11,7 @@ const MenuButton = ({ isMenuOpen, isClose, setMenuOpen, setClose }: MenuButtonPr
         <button
             className='relative block aspect-square h-8 cursor-pointer sm:hidden'
             onClick={toggleMenu}
+            aria-label='Abrir e fechar o menu'
         >
             <div
                 className={clsx(

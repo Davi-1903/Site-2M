@@ -20,7 +20,10 @@ const ThemeButton = () => {
                     getLeft(theme),
                 )}
             ></div>
-            <button className='relative box-content inline cursor-default p-2'>
+            <button
+                className='relative box-content inline cursor-default p-2'
+                aria-label='Trocar para tema claro'
+            >
                 <IconSun
                     size={24}
                     className={clsx(
@@ -30,7 +33,10 @@ const ThemeButton = () => {
                     onClick={() => setTheme('light')}
                 />
             </button>
-            <button className='relative box-content inline cursor-default p-2'>
+            <button
+                className='relative box-content inline cursor-default p-2'
+                aria-label='Trocar para tema escuro'
+            >
                 <IconMoon
                     size={24}
                     className={clsx(
@@ -40,7 +46,10 @@ const ThemeButton = () => {
                     onClick={() => setTheme('dark')}
                 />
             </button>
-            <button className='relative box-content inline cursor-default p-2'>
+            <button
+                className='relative box-content inline cursor-default p-2'
+                aria-label='Usar tema do sistema'
+            >
                 <IconDeviceDesktop
                     size={24}
                     className={clsx(
