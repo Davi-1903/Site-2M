@@ -61,3 +61,10 @@ export interface LoadingProps {
     isReady: boolean;
     setLoadingEnd: Dispatch<SetStateAction<boolean>>;
 }
+
+export interface ShirtProps {
+    id: number;
+    name: string;
+    image: { name: string; url: string };
+    description: string;
+}

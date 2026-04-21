@@ -85,6 +85,9 @@ const Presentations = () => {
             id='apresentacoes'
             className='relative overflow-x-clip bg-secundary-100 md:h-[calc(100vh+150vw)]'
         >
+            <h2 className='pt-10 text-center font-primary text-4xl font-bold text-primary-100 md:hidden'>
+                Apresentações
+            </h2>
             <div
                 className='sticky top-0 w-screen px-6 pt-12 pb-32 transition-transform ease-[cubic-bezier(0.6,0.7.0,0.6,1)] sm:px-12 sm:pt-24 md:h-screen md:w-[200vw] md:px-16 md:py-32'
                 style={{

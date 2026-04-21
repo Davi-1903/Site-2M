@@ -22,8 +22,8 @@ const links: Link[] = [
     },
     {
         id: 3,
-        name: 'Ternos',
-        url: '#ternos',
+        name: 'Camisas',
+        url: '#camisas',
         target: '_self',
     },
     {
