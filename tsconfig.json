@@ -16,6 +16,7 @@
         "allowImportingTsExtensions": true,
         "noUncheckedSideEffectImports": true,
 
+        "ignoreDeprecations": "6.0",
         "baseUrl": ".",
         "paths": {
             "@/*": ["src/*"]
