@@ -46,12 +46,14 @@ const Shirts = () => {
     return (
         <section
             id='camisas'
-            className='columns-sm gap-16 bg-secundary-100 px-8 py-16 md:px-16 md:py-32'
+            className='bg-secundary-100 px-8 py-16 md:px-16 md:py-32 md:pt-0'
         >
             <h2 className='mb-22 text-center font-primary text-4xl font-bold text-primary-100 md:hidden'>Camisas</h2>
-            {shirts.map(shirt => (
-                <Shirt {...shirt} />
-            ))}
+            <div className='mx-auto max-w-400 columns-1 gap-8 lg:columns-2 lg:gap-16'>
+                {shirts.map(shirt => (
+                    <Shirt {...shirt} />
+                ))}
+            </div>
         </section>
     );
 };
