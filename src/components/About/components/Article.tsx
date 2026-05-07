@@ -92,7 +92,7 @@ const Article = ({ title, descriptions, image }: ArticleProps) => {
                 <img
                     src={image}
                     alt={title}
-                    className='mx-auto aspect-square w-full max-w-xl rounded-2xl'
+                    className='mx-auto aspect-square w-full max-w-xl rounded-2xl object-cover'
                 />
             </div>
         </article>

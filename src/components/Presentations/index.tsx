@@ -1,5 +1,6 @@
 import { memo, useEffect, useRef, useState } from 'react';
 import Presentation from './components/Presentation';
+import Ginastica from '@/assets/presentations/ginastica.webp';
 import Peca from '@/assets/presentations/peca.webp';
 import Danca from '@/assets/presentations/danca.webp';
 
@@ -16,7 +17,7 @@ const presentations = [
                 com <strong>Aladin</strong>.
             </span>,
         ],
-        image: '...',
+        image: Ginastica,
     },
     {
         id: 2,

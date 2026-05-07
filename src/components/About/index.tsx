@@ -1,5 +1,5 @@
 import Article from './components/Article';
-import Info from '@/assets/about/Info.webp';
+import Info from '@/assets/about/info.webp';
 import Campus from '@/assets/about/campus.webp';
 
 const About = () => {
