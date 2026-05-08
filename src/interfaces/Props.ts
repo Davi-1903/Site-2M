@@ -66,5 +66,6 @@ export interface ShirtProps {
     id: number;
     name: string;
     image: { name: string; url: string };
+    year: string;
     description: string;
 }

@@ -34,7 +34,7 @@ const Footer = () => {
                 />
             </div>
             <div className='flex flex-col-reverse items-center justify-between gap-4 bg-secundary-200 p-4 font-primary text-primary-100 sm:flex-row lg:text-lg'>
-                <p className='text-center'>Feito com 💙</p>
+                <p className='text-center'>Feito com 💙 e por humanos 🙃</p>
                 <p className='text-center'>
                     &copy; {new Date().getFullYear()} <strong>InfoWeb 2M</strong>. Todos os direitos reservados.
                 </p>

@@ -60,6 +60,15 @@
     }
 }
 
+@utility inverted {
+    clip-path: path(
+        'M12.5,0H267.5A12.5,12.5 0,0,1 280,12.5V232.5A12.5,12.5 0,0,1 267.5,245H217.5A12.5,12.5 0,0,0 205,257.5V267.5A12.5,12.5 0,0,1 192.5,280H12.5A12.5,12.5 0,0,1 0,267.5V12.5A12.5,12.5 0,0,1 12.5,0Z'
+    );
+    width: 280px;
+    height: 280px;
+    aspect-ratio: 1 / 1;
+}
+
 @utility animate-fade-in {
     animation: fade-in 500ms ease forwards;
 }

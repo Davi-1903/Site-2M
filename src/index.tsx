@@ -23,8 +23,8 @@ const Root = () => {
                     />
                 )}
                 <Suspense fallback={null}>
-                    <OnMountSignal onMount={() => setReady(true)} />
                     <App loadingEnd={loadingEnd} />
+                    <OnMountSignal onMount={() => setReady(true)} />
                 </Suspense>
             </StrictMode>
         </>
