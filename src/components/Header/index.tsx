@@ -34,8 +34,8 @@ const links: Link[] = [
     },
     {
         id: 5,
-        name: 'Contato',
-        url: '#contato',
+        name: 'Contatos',
+        url: '#contatos',
         target: '_self',
     },
 ];

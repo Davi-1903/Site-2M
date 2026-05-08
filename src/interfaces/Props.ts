@@ -69,3 +69,11 @@ export interface ShirtProps {
     year: string;
     description: string;
 }
+
+export interface ContactProps {
+    id: number;
+    name: string;
+    description: string;
+    link: string;
+    icon: ReactNode;
+}
