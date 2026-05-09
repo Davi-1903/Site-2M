@@ -93,6 +93,10 @@
     animation: translate-down 2s ease forwards;
 }
 
+@utility animate-translate-up {
+    animation: translate-up 2s ease forwards;
+}
+
 @utility animate-loading {
     animation: animation-loading 1s 1.75s ease forwards;
 }
@@ -114,6 +118,18 @@
 
     to {
         opacity: 0;
+    }
+}
+
+@keyframes translate-up {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: none;
+        opacity: 1;
     }
 }
 
