@@ -86,7 +86,7 @@ const Presentations = () => {
             id='apresentacoes'
             className='relative overflow-x-clip bg-secundary-100 md:h-[calc(100vh+150vw)]'
         >
-            <h2 className='pt-10 text-center font-primary text-4xl font-bold text-primary-100 md:hidden'>
+            <h2 className='py-10 text-center font-primary text-4xl font-bold text-primary-100 md:hidden'>
                 Apresentações
             </h2>
             <div

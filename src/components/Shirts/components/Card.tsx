@@ -46,7 +46,9 @@ const Shirt = ({ name, image, year, description }: ShirtProps) => {
             <div className='flex-1 basis-60'>
                 <h3 className='font-secundary text-2xl font-bold text-pretty text-primary-100 lg:text-2xl'>{name}</h3>
                 <hr className='my-2 border border-primary-100' />
-                <p className='font-secundary text-lg text-balance text-primary-100 md:text-xl'>{description}</p>
+                <p className='text-justify font-secundary text-lg text-primary-100 md:text-xl md:text-balance'>
+                    {description}
+                </p>
             </div>
         </article>
     );

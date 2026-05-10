@@ -53,7 +53,7 @@ const Shirts = () => {
             id='camisas'
             className='bg-secundary-100 px-8 py-16 pt-0 md:px-16 md:py-32 md:pt-16'
         >
-            <h2 className='mb-22 text-center font-primary text-4xl font-bold text-primary-100 lg:hidden'>Camisas</h2>
+            <h1 className='mb-22 text-center font-primary text-4xl font-bold text-primary-100 lg:hidden'>Camisas</h1>
             <div className='mx-auto flex max-w-400 flex-wrap gap-8 lg:gap-12'>
                 {shirts.map(shirt => (
                     <Shirt {...shirt} />

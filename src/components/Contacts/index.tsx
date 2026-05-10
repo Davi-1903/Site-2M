@@ -7,7 +7,7 @@ const Contacts = () => {
             id: 1,
             name: 'Banquinho',
             description:
-                'Acesse o nosso Banquinho e tenha acesso a resumos, códigos e muito mais sobre as matérias técnicas do IFRN',
+                'Acesse o Banquinho e tenha acesso a resumos completos, códigos-fonte, anotações e materiais extras sobre as matérias técnicas do IFRN',
             link: 'https://github.com/livialop/Banquinho',
             icon: <IconBrandGithub className='h-[28pt] w-[28pt] stroke-secundary-100' />,
         },
@@ -30,12 +30,12 @@ const Contacts = () => {
     return (
         <section
             id='contatos'
-            className='flex min-h-screen flex-col bg-secundary-100 px-8 py-16 md:px-16 md:pt-0 xl:px-24 xl:py-24'
+            className='relative flex min-h-screen flex-col gap-24 bg-secundary-100 px-8 pt-8 pb-12 md:px-16 lg:pt-24 lg:pb-0 xl:px-24'
         >
-            <h1 className='mb-12 block text-center font-primary text-4xl font-bold text-primary-100 lg:hidden'>
+            <h1 className='block text-center font-primary text-4xl font-bold text-primary-100 lg:text-left lg:text-6xl'>
                 Contatos
             </h1>
-            <div className='grid flex-1 items-center gap-12 lg:grid-cols-3 lg:grid-rows-3 lg:gap-16'>
+            <div className='grid gap-12 perspective-distant lg:grid-cols-3 lg:gap-16'>
                 {contacts.map(contact => (
                     <Contact
                         key={contact.id}
