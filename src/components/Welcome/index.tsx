@@ -36,7 +36,7 @@ const Welcome = ({ loadingEnd }: WelcomeProps) => {
     return (
         <section
             id='boas-vindas'
-            className='relative -z-1 grid min-h-screen place-items-center'
+            className='relative -z-1 grid min-h-svh place-items-center'
         >
             <Parallax />
             <h1

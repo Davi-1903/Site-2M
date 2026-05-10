@@ -30,7 +30,7 @@ const Contacts = () => {
     return (
         <section
             id='contatos'
-            className='relative flex min-h-screen flex-col gap-24 bg-secundary-100 px-8 pt-8 pb-12 md:px-16 lg:pt-24 lg:pb-0 xl:px-24'
+            className='relative flex min-h-svh flex-col gap-24 bg-secundary-100 px-8 pt-8 pb-12 md:px-16 lg:pt-24 lg:pb-0 xl:px-24'
         >
             <h1 className='block text-center font-primary text-4xl font-bold text-primary-100 lg:text-left lg:text-6xl'>
                 Contatos

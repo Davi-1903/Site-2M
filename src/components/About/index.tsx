@@ -65,7 +65,7 @@ const About = () => {
     return (
         <section
             id='about'
-            className='relative min-h-screen overflow-x-hidden bg-secundary-100 px-8 pt-24 pb-16 md:px-24 md:pt-56'
+            className='relative min-h-svh overflow-x-hidden bg-secundary-100 px-8 pt-24 pb-16 md:px-24 md:pt-56'
         >
             <svg
                 xmlns='http://www.w3.org/2000/svg'
