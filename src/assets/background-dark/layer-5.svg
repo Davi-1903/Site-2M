@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1600mm"
+   height="940mm"
+   viewBox="0 0 1600 940.00001"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs1"><linearGradient
+       id="linearGradient4"><stop
+         style="stop-color:#ffefce;stop-opacity:1;"
+         offset="0"
+         id="stop3" /><stop
+         style="stop-color:#141927;stop-opacity:1"
+         offset="1"
+         id="stop4" /></linearGradient><linearGradient
+       xlink:href="#linearGradient4"
+       id="linearGradient3"
+       x1="821.16687"
+       y1="2174.3069"
+       x2="819.1167"
+       y2="448.30814"
+       gradientUnits="userSpaceOnUse" /></defs><rect
+     style="opacity:1;fill:url(#linearGradient3);fill-opacity:1;stroke-width:2.01495;stroke-linecap:round;stroke-miterlimit:4.6;paint-order:stroke fill markers"
+     id="rect1"
+     width="1600"
+     height="940"
+     x="0"
+     y="0" /><path
+     id="path2"
+     style="opacity:1;fill:#ffefce;fill-opacity:1;stroke-width:0.54814;stroke-linecap:round;stroke-miterlimit:4.6;paint-order:stroke fill markers"
+     d="m 1253.4771,167.61267 a 68.339409,68.339409 0 0 1 23.4179,51.50076 68.339409,68.339409 0 0 1 -68.3395,68.33912 68.339409,68.339409 0 0 1 -18.2636,-2.4855 68.339409,68.339409 0 0 0 44.9215,16.83872 68.339409,68.339409 0 0 0 68.3395,-68.33948 68.339409,68.339409 0 0 0 -50.0758,-65.85362 z" /></svg>

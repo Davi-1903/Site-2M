@@ -1,10 +1,10 @@
-import { useState } from 'react';
 import { IconDeviceDesktop, IconMoon, IconSun } from '@tabler/icons-react';
+import { useTheme } from '@/context/themeContext';
 import type { Theme } from '@/interfaces/Objects';
 import clsx from 'clsx';
 
 const ThemeButton = () => {
-    const [theme, setTheme] = useState<Theme>('system'); // Improvisado
+    const { theme, setTheme } = useTheme();
 
     const getLeft = (theme: Theme) => {
         if (theme === 'light') return 'left-1/30';

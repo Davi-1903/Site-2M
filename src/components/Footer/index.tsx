@@ -1,9 +1,19 @@
 import { IconBrandGithub } from '@tabler/icons-react';
-import LogoTipo from '../../../public/logotipo-footer-light.svg';
+import { useTheme, getPrefersColorScheme } from '../../context/themeContext';
+import LogoTipoLight from '../../../public/logotipo-footer-light.svg';
+import LogoTipoDark from '../../../public/logotipo-footer-dark.svg';
 import BackButton from './components/BackButton';
 import ThemeButton from './components/ThemeButton';
 
 const Footer = () => {
+    const { theme } = useTheme();
+
+    const getLogoFooter = () => {
+        if (theme === 'light') return LogoTipoLight;
+        if (theme === 'dark') return LogoTipoDark;
+        return getPrefersColorScheme() === 'dark' ? LogoTipoDark : LogoTipoLight;
+    };
+
     return (
         <footer className='bg-secundary-100'>
             <div className='mx-auto grid max-w-400 grid-cols-[auto_auto] grid-rows-3 gap-4 p-4 sm:grid-cols-[auto_auto_1fr] sm:grid-rows-[auto_auto_auto] lg:gap-8 lg:p-8'>
@@ -28,7 +38,7 @@ const Footer = () => {
                     </button>
                 </a>
                 <img
-                    src={LogoTipo}
+                    src={getLogoFooter()}
                     alt='Logo'
                     className='col-span-3 mx-auto hidden w-full select-none lg:block'
                 />

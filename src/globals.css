@@ -9,6 +9,13 @@
     --cursor-pointer: url('../public/cursors/cursor-pointer-light.svg') 3 0, pointer;
 }
 
+.dark {
+    --primary-color: #ffefce;
+    --secundary-color: #212842;
+    --cursor-default: url('../public/cursors/cursor-default-dark.svg'), auto;
+    --cursor-pointer: url('../public/cursors/cursor-pointer-dark.svg') 3 0, pointer;
+}
+
 @theme inline {
     --font-primary: var(--font-primary);
     --font-secundary: var(--font-secundary);

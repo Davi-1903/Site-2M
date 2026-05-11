@@ -1,5 +1,6 @@
 import { lazy, StrictMode, Suspense, useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
+import { ThemeProvider } from './context/themeContext';
 import Loading from './components/Loading';
 import './globals.css';
 
@@ -16,16 +17,18 @@ const Root = () => {
     return (
         <>
             <StrictMode>
-                {!loadingEnd && (
-                    <Loading
-                        isReady={isReady}
-                        setLoadingEnd={setLoadingEnd}
-                    />
-                )}
-                <Suspense fallback={null}>
-                    <App loadingEnd={loadingEnd} />
-                    <OnMountSignal onMount={() => setReady(true)} />
-                </Suspense>
+                <ThemeProvider>
+                    {!loadingEnd && (
+                        <Loading
+                            isReady={isReady}
+                            setLoadingEnd={setLoadingEnd}
+                        />
+                    )}
+                    <Suspense fallback={null}>
+                        <App loadingEnd={loadingEnd} />
+                        <OnMountSignal onMount={() => setReady(true)} />
+                    </Suspense>
+                </ThemeProvider>
             </StrictMode>
         </>
     );
