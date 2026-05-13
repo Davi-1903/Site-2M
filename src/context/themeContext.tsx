@@ -7,15 +7,11 @@ const getPrefersColorScheme = (): Theme => {
 };
 
 const loadTheme = (): Theme => {
-    const savedTheme = localStorage.getItem('theme');
-    if (savedTheme) {
-        return savedTheme as Theme;
-    }
-    return getPrefersColorScheme();
+    return (localStorage.getItem('theme') as Theme) || 'system';
 };
 
 const themeContext = createContext<ThemeContextType>({
-    theme: 'light',
+    theme: 'system',
     setTheme: () => {},
 });
 
