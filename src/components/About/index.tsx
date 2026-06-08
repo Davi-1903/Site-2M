@@ -1,8 +1,11 @@
 import Article from './components/Article';
 import Info from '@/assets/about/info.webp';
 import Campus from '@/assets/about/campus.webp';
+import { getPrefersColorScheme, useTheme } from '@/context/themeContext';
+import clsx from 'clsx';
 
 const About = () => {
+    const { theme } = useTheme();
     const informations = [
         {
             id: 1,
@@ -62,6 +65,11 @@ const About = () => {
         },
     ];
 
+    const isDark = (): boolean => {
+        if (theme === 'system') return getPrefersColorScheme() === 'dark';
+        return theme === 'dark';
+    };
+
     return (
         <section
             id='about'
@@ -71,7 +79,7 @@ const About = () => {
                 xmlns='http://www.w3.org/2000/svg'
                 preserveAspectRatio='none'
                 viewBox='0 0 1000 100'
-                className='absolute top-0 left-0 w-screen fill-[#000b22]'
+                className={clsx('absolute top-0 left-0 w-screen', isDark() ? 'fill-[#314382]' : 'fill-[#000b22]')}
             >
                 <g>
                     <path d='M0 100V0h1000v4L0 100z'></path>
