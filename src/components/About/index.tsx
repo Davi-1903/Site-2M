@@ -1,6 +1,7 @@
 import Article from './components/Article';
 import Info from '@/assets/about/info.webp';
 import Campus from '@/assets/about/campus.webp';
+import Banquinho from '@/assets/about/banquinho.webp';
 import { getPrefersColorScheme, useTheme } from '@/context/themeContext';
 import clsx from 'clsx';
 
@@ -62,6 +63,28 @@ const About = () => {
                 </p>,
             ],
             image: Campus,
+        },
+        {
+            id: 4,
+            title: 'Banquinho',
+            descriptions: [
+                <p>
+                    Este é o{' '}
+                    <a
+                        href='https://github.com/livialop/Banquinho'
+                        target='_blank'
+                        className='cursor-pointer underline hover:no-underline'
+                    >
+                        <strong>Banquinho</strong>
+                    </a>
+                    , a nossa logomarca. Ela foi criada em 2025, fruto de um projeto na plataforma{' '}
+                    <strong>Github</strong> e mantido pelos alunos da nossa turma. Este projeto é um repositório feito
+                    para salvar todos que passam sufoco ao estudar para matérias técnicas. Mas por que um gato em um
+                    banco? Bom, sáo 2 motivos. Primeiro: é uma junção, o banco (banco de códigos, resumos, etc) com o
+                    gatinho (mascote da plataforma, na verdade é um híbrido...); Segundo: é muito fofo.
+                </p>,
+            ],
+            image: Banquinho,
         },
     ];
 
