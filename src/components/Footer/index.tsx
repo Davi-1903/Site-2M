@@ -1,7 +1,7 @@
 import { IconBrandGithub } from '@tabler/icons-react';
 import { useTheme, getPrefersColorScheme } from '../../context/themeContext';
-import LogoTipoLight from '../../../public/logotipo-footer-light.svg';
-import LogoTipoDark from '../../../public/logotipo-footer-dark.svg';
+import LogoTipoLight from '../../../public/logos/logotipo-footer-light.svg';
+import LogoTipoDark from '../../../public/logos/logotipo-footer-dark.svg';
 import BackButton from './components/BackButton';
 import ThemeButton from './components/ThemeButton';
 

@@ -5,8 +5,8 @@ import type { HeaderProps } from '@/interfaces/Props';
 import MenuButton from './components/MenuButton';
 import MenuDesk from './components/MenuDesk';
 import MenuMobile from './components/MenuMobile';
-import LogoLight from '../../../public/logo-header-light.svg';
-import LogoDark from '../../../public/logo-header-dark.svg';
+import LogoLight from '../../../public/logos/logo-header-light.svg';
+import LogoDark from '../../../public/logos/logo-header-dark.svg';
 import clsx from 'clsx';
 
 const links: Link[] = [
