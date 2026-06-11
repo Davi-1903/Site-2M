@@ -1,4 +1,5 @@
 import Article from './components/Article';
+import Nos from '@/assets/about/nos.webp';
 import Info from '@/assets/about/info.webp';
 import Campus from '@/assets/about/campus.webp';
 import Banquinho from '@/assets/about/banquinho.webp';
@@ -24,7 +25,7 @@ const About = () => {
                     vira <strong>commit</strong> no GitHub.
                 </p>,
             ],
-            image: '...',
+            image: Nos,
         },
         {
             id: 2,
