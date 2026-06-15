@@ -12,4 +12,9 @@ export default defineConfig({
             '@': './src',
         },
     },
+    performance: {
+        chunkSplit: {
+            strategy: 'split-by-module',
+        },
+    },
 });
