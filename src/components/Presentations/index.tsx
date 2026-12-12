@@ -47,6 +47,14 @@ const presentations = [
         ],
         image: Danca,
     },
+    {
+        // É mais de uma apresentação
+        id: 4,
+        title: 'Dia da hispanidad',
+        date: '09/12/2026 e 14/12/2026',
+        description: [],
+        image: '', // Vejo já
+    },
 ];
 
 const Presentations = () => {

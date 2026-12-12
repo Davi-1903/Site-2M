@@ -87,6 +87,26 @@ const About = () => {
             ],
             image: Banquinho,
         },
+        {
+            id: 5,
+            title: 'Viagem',
+            descriptions: [
+                <p>
+                    Viagem do 4º ano, um dos momentos mais aguardados e ao mesmo tempo o mais evitados. Afinal, se a
+                    viagem ocorria apenas no final do curso, então tudo acabaria... Visitamos o Centro Cultural
+                    Trampolim da Vitória (<strong>CCTV</strong>), depois o Centro de Lançamento da Barreira do Inferno (
+                    <strong>CLBI</strong>), o Instituto do Cérebro (<strong>IC</strong>), o Instituto Metrópole Digital
+                    (<strong>IMD</strong>) e por último o Museu de Ciências Morfológicas. Foram 2 dias de aprendizado e
+                    várias dores de cabeça ao professores responsáveis.
+                </p>,
+                <p>
+                    Foi simplesmente incrível, nos divertimos ao extremo e também foi o marco para o inicio do fim...
+                    (aqui eu chorei escrevendo). Por isso, essas foram algumas das memórias mais felizes dos nosso 4
+                    anos de <strong>IF</strong>, mas vamos chorar ao lembrar...
+                </p>,
+            ],
+            image: '', // Vejo já essa foto
+        },
     ];
 
     const isDark = (): boolean => {

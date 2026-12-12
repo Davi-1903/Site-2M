@@ -1,0 +1,29 @@
+{
+	"files": [
+		{
+			"path": "src/components/About/index.tsx",
+			"bookmarks": [
+				{
+					"line": 1,
+					"column": 0,
+					"label": "Usar foto de terno na frente do IF"
+				},
+				{
+					"line": 10,
+					"column": 0,
+					"label": "Adicionar sobre a viagem do 4º ano"
+				}
+			]
+		},
+		{
+			"path": "src/components/Presentations/index.tsx",
+			"bookmarks": [
+				{
+					"line": 49,
+					"column": 0,
+					"label": "Adicionar sobre apresentações da hispanidad"
+				}
+			]
+		}
+	]
+}
