@@ -27,7 +27,7 @@ const ThemeButton = () => {
                 <IconSun
                     size={24}
                     className={clsx(
-                        'transition-colors duration-750',
+                        'cursor-pointer transition-colors duration-750',
                         theme === 'light' ? 'stroke-secundary-100' : 'stroke-primary-100',
                     )}
                     onClick={() => setTheme('light')}
@@ -40,7 +40,7 @@ const ThemeButton = () => {
                 <IconMoon
                     size={24}
                     className={clsx(
-                        'transition-colors duration-750',
+                        'cursor-pointer transition-colors duration-750',
                         theme === 'dark' ? 'stroke-secundary-100' : 'stroke-primary-100',
                     )}
                     onClick={() => setTheme('dark')}
@@ -53,7 +53,7 @@ const ThemeButton = () => {
                 <IconDeviceDesktop
                     size={24}
                     className={clsx(
-                        'transition-colors duration-750',
+                        'cursor-pointer transition-colors duration-750',
                         theme === 'system' ? 'stroke-secundary-100' : 'stroke-primary-100',
                     )}
                     onClick={() => setTheme('system')}

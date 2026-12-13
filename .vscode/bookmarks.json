@@ -12,6 +12,11 @@
 					"line": 10,
 					"column": 0,
 					"label": "Adicionar sobre a viagem do 4º ano"
+				},
+				{
+					"line": 80,
+					"column": 0,
+					"label": "Não sei se é logo"
 				}
 			]
 		},
@@ -19,9 +24,39 @@
 			"path": "src/components/Presentations/index.tsx",
 			"bookmarks": [
 				{
-					"line": 49,
+					"line": 51,
 					"column": 0,
 					"label": "Adicionar sobre apresentações da hispanidad"
+				}
+			]
+		},
+		{
+			"path": "src/components/Shirts/index.tsx",
+			"bookmarks": [
+				{
+					"line": 58,
+					"column": 0,
+					"label": "Mudar, muito feio"
+				}
+			]
+		},
+		{
+			"path": "src/components/Contacts/index.tsx",
+			"bookmarks": [
+				{
+					"line": 7,
+					"column": 0,
+					"label": "Mudar o estilo (sei lá, ficou feio)"
+				}
+			]
+		},
+		{
+			"path": "src/App.tsx",
+			"bookmarks": [
+				{
+					"line": 16,
+					"column": 0,
+					"label": "Adicionar sessão final de despedida"
 				}
 			]
 		}

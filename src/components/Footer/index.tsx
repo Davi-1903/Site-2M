@@ -4,6 +4,7 @@ import LogoTipoLight from '../../../public/logos/logotipo-footer-light.svg';
 import LogoTipoDark from '../../../public/logos/logotipo-footer-dark.svg';
 import BackButton from './components/BackButton';
 import ThemeButton from './components/ThemeButton';
+import Contacts from './components/Contacts';
 
 const Footer = () => {
     const { theme } = useTheme();
@@ -16,7 +17,7 @@ const Footer = () => {
 
     return (
         <footer className='bg-secundary-100'>
-            <div className='mx-auto grid max-w-400 grid-cols-[auto_auto] grid-rows-3 gap-4 p-4 sm:grid-cols-[auto_auto_1fr] sm:grid-rows-[auto_auto_auto] lg:gap-8 lg:p-8'>
+            <div className='mx-auto grid max-w-400 grid-cols-[auto_auto] grid-rows-3 gap-4 p-4 sm:grid-cols-[auto_auto_1fr] sm:grid-rows-[auto_auto_auto_auto] lg:gap-8 lg:p-8'>
                 <p className='col-span-full text-center font-primary text-primary-100 sm:col-[3/4] sm:row-[1/2] sm:text-right sm:text-lg'>
                     Agradeçemos sua visita! 😽
                 </p>
@@ -37,6 +38,7 @@ const Footer = () => {
                         />
                     </button>
                 </a>
+                <Contacts />
                 <img
                     src={getLogoFooter()}
                     alt='Logo'

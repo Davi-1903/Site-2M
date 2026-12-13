@@ -28,12 +28,6 @@ const links: Link[] = [
         url: '#camisas',
         target: '_self',
     },
-    {
-        id: 5,
-        name: 'Contatos',
-        url: '#contatos',
-        target: '_self',
-    },
 ];
 
 const Header = ({ loadingEnd }: HeaderProps) => {
