@@ -3,6 +3,7 @@ import Nos from '@/assets/about/nos.webp';
 import Info from '@/assets/about/info.webp';
 import Campus from '@/assets/about/campus.webp';
 import Banquinho from '@/assets/about/banquinho.webp';
+import Viagem from '@/assets/about/viagem.webp';
 import { getPrefersColorScheme, useTheme } from '@/context/themeContext';
 import clsx from 'clsx';
 
@@ -105,7 +106,7 @@ const About = () => {
                     anos de <strong>IF</strong>, mas vamos chorar ao lembrar...
                 </p>,
             ],
-            image: '', // Vejo já essa foto
+            image: Viagem,
         },
     ];
 
