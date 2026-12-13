@@ -9,24 +9,9 @@
 					"label": "Usar foto de terno na frente do IF"
 				},
 				{
-					"line": 10,
+					"line": 107,
 					"column": 0,
-					"label": "Adicionar sobre a viagem do 4º ano"
-				},
-				{
-					"line": 80,
-					"column": 0,
-					"label": "Não sei se é logo"
-				}
-			]
-		},
-		{
-			"path": "src/components/Presentations/index.tsx",
-			"bookmarks": [
-				{
-					"line": 51,
-					"column": 0,
-					"label": "Adicionar sobre apresentações da hispanidad"
+					"label": "Adicionar uma foto da turma durante a viagem"
 				}
 			]
 		},
@@ -37,16 +22,6 @@
 					"line": 58,
 					"column": 0,
 					"label": "Mudar, muito feio"
-				}
-			]
-		},
-		{
-			"path": "src/components/Contacts/index.tsx",
-			"bookmarks": [
-				{
-					"line": 7,
-					"column": 0,
-					"label": "Mudar o estilo (sei lá, ficou feio)"
 				}
 			]
 		},

@@ -1,7 +1,7 @@
 import Article from './components/Article';
 import Nos from '@/assets/about/nos.webp';
 import Info from '@/assets/about/info.webp';
-import Campus from '@/assets/about/campus.jpg';
+import Campus from '@/assets/about/campus.webp';
 import Banquinho from '@/assets/about/banquinho.webp';
 import { getPrefersColorScheme, useTheme } from '@/context/themeContext';
 import clsx from 'clsx';
@@ -78,11 +78,11 @@ const About = () => {
                     >
                         <strong>Banquinho</strong>
                     </a>
-                    , a nossa logo. Ela foi criada em 2025, fruto de um projeto na plataforma{' '}
-                    <strong>Github</strong> e mantido pelos alunos da nossa turma. Este projeto é um repositório feito
-                    para salvar todos que passam sufoco ao estudar para matérias técnicas. Mas por que um gato em um
-                    banco? Bom, são 2 motivos. Primeiro: é uma junção, o banco (banco de códigos, resumos, etc) com o
-                    gatinho (mascote da plataforma, na verdade é um híbrido...); Segundo: é muito fofo.
+                    , a nossa logo. Ela foi criada em 2025, fruto de um projeto na plataforma <strong>Github</strong> e
+                    mantido pelos alunos da nossa turma. Este projeto é um repositório feito para salvar todos que
+                    passam sufoco ao estudar para matérias técnicas. Mas por que um gato em um banco? Bom, são 2
+                    motivos. Primeiro: é uma junção, o banco (banco de códigos, resumos, etc) com o gatinho (mascote da
+                    plataforma, na verdade é um híbrido...); Segundo: é muito fofo.
                 </p>,
             ],
             image: Banquinho,

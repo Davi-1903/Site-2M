@@ -58,7 +58,7 @@ const Contacts = () => {
 
     return (
         <div className='col-span-2 col-start-1'>
-            <ul className='flex w-full justify-between'>
+            <ul className='flex w-fit justify-between gap-6 not-sm:mx-auto sm:w-full'>
                 {contacts.map(contact => (
                     <a
                         key={contact.id}
