@@ -3,6 +3,8 @@ import Presentation from './components/Presentation';
 import Ginastica from '@/assets/presentations/ginastica.webp';
 import Peca from '@/assets/presentations/peca.webp';
 import Danca from '@/assets/presentations/danca.webp';
+import PecaHispanidad from '@/assets/presentations/peca-hispanidad.webp';
+import DancaHispanidad from '@/assets/presentations/danca-hispanidad.webp';
 
 const presentations = [
     {
@@ -48,12 +50,29 @@ const presentations = [
         image: Danca,
     },
     {
-        // É mais de uma apresentação
         id: 4,
-        title: 'Dia da hispanidad',
-        date: '09/12/2026 e 14/12/2026',
-        description: [],
-        image: '', // Vejo já
+        title: 'Peça do dia da hispanidad',
+        date: '09/12/2026',
+        descriptions: [
+            <span>
+                No dia da hispanidad nossa turma apresentou uma peça de teatro de uma família <strong>Cubana</strong>{' '}
+                (nosso país). O <strong>El Muerto Vivente</strong> é uma esquete de comédia feito 100% pela nossa turma
+                e 100% em espanhol e, de acordo com as risadas do público, muito engraçada...
+            </span>,
+        ],
+        image: PecaHispanidad,
+    },
+    {
+        id: 5,
+        title: 'Dança do dia da hispanidad',
+        date: '09/12/2026',
+        descriptions: [
+            <span>
+                No dia da hispanidad nossa turma apresentou uma dança de um país <strong>Hispânico</strong> (nosso
+                país). A nossa dança foi a <strong>Salsa</strong>, uma dança espanhola muito famosa.
+            </span>,
+        ],
+        image: DancaHispanidad,
     },
 ];
 
@@ -92,13 +111,13 @@ const Presentations = () => {
         <section
             ref={presentationRef}
             id='apresentacoes'
-            className='relative overflow-x-clip bg-secundary-100 md:h-[calc(100svh+150svw)]'
+            className='relative overflow-x-clip bg-secundary-100 md:h-[calc(100svh+220svw)]'
         >
             <h2 className='py-10 text-center font-primary text-4xl font-bold text-primary-100 md:hidden'>
                 Apresentações
             </h2>
             <div
-                className='sticky top-0 w-screen px-6 pt-12 pb-32 transition-transform ease-[cubic-bezier(0.6,0.7.0,0.6,1)] sm:px-12 sm:pt-24 md:h-screen md:w-[200vw] md:px-16 md:py-32'
+                className='sticky top-0 w-screen px-6 pt-12 pb-32 transition-transform ease-[cubic-bezier(0.6,0.7.0,0.6,1)] sm:px-12 sm:pt-24 md:h-screen md:w-[260vw] md:px-16 md:py-32'
                 style={{
                     transform: `translateX(${-scroll}px)`,
                 }}
