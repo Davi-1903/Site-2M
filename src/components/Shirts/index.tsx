@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from 'react';
 import Shirt from './components/Card';
 import Terno1 from '@/assets/shirts/terno-1.webp';
 import CamisaPeca from '@/assets/shirts/camisa-peca.webp';
@@ -43,18 +44,54 @@ const shirts = [
         image: { name: 'Farda de conluintes', url: Farda },
         year: '2026',
         description:
-            'Essa é a nossa farda de concluintes, utilizada durante o 4º e último ano de nossa jornada. Ela é simboliza o inicio de nossa despedida ao IFRN e da nossa turma... 2M...',
+            'Essa é a nossa farda de concluintes, utilizada durante o 4º e último ano de nossa jornada. Ela simboliza o inicio de nossa despedida ao IFRN e da nossa turma... 2M...',
     },
 ];
 
 const Shirts = () => {
+    const [scroll, setScroll] = useState(-getStartPosition());
+    const shirtsRef = useRef<HTMLElement | null>(null);
+
+    function getStartPosition(): number {
+        const height = window.innerHeight;
+        if (height < 768) return 0; // 768px = `md` do Tailwind
+        return height;
+    }
+
+    useEffect(() => {
+        const resetScroll = () => {
+            if (window.innerHeight < 768) setScroll(0);
+        };
+
+        const handleScroll = () => {
+            if (!shirtsRef.current || window.innerHeight < 768) return;
+
+            const newScroll = window.scrollY - (shirtsRef.current.offsetTop - window.innerHeight) - window.innerHeight;
+            setScroll(newScroll);
+        };
+
+        window.addEventListener('scroll', handleScroll);
+        window.addEventListener('resize', resetScroll);
+        return () => {
+            window.removeEventListener('scroll', handleScroll);
+            window.removeEventListener('resize', resetScroll);
+        };
+    }, []);
+
     return (
         <section
             id='camisas'
-            className='bg-secundary-100 px-8 py-16 pt-0 md:px-16 md:py-32 md:pt-16'
+            ref={shirtsRef}
+            className='relative overflow-hidden bg-secundary-100 px-8 py-16 pt-0 md:px-16 md:py-32 md:pt-16'
         >
             <h1 className='mb-22 text-center font-primary text-4xl font-bold text-primary-100 lg:hidden'>Camisas</h1>
-            <div className='mx-auto flex max-w-400 flex-wrap gap-8 lg:gap-12'>
+            <div
+                className='absolute left-1/2 h-0 w-0.5 bg-linear-to-b from-transparent to-primary-100 to-15%'
+                style={{
+                    height: `${Math.max(0, scroll + window.innerHeight / 2)}px`,
+                }}
+            ></div>
+            <div className='mx-auto flex max-w-400 flex-col items-center gap-8 lg:gap-12'>
                 {shirts.map(shirt => (
                     <Shirt {...shirt} />
                 ))}

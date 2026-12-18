@@ -29,7 +29,7 @@ const Shirt = ({ name, image, year, description }: ShirtProps) => {
         <article
             ref={shirtRef}
             className={clsx(
-                'flex flex-1 basis-sm break-inside-avoid flex-wrap gap-4 rounded-4xl border-2 border-primary-100 bg-secundary-100 p-3 opacity-0 lg:p-4',
+                'flex w-3xl items-center gap-8 bg-linear-[0deg,transparent,var(--color-secundary-100)_20%,var(--color-secundary-100)_80%,transparent] opacity-0 lg:p-4 lg:py-24',
                 emerge && 'animate-translate-up',
             )}
         >
@@ -46,7 +46,7 @@ const Shirt = ({ name, image, year, description }: ShirtProps) => {
             <div className='flex-1 basis-60'>
                 <h3 className='font-secundary text-2xl font-bold text-pretty text-primary-100 lg:text-2xl'>{name}</h3>
                 <hr className='my-2 border border-primary-100' />
-                <p className='text-justify font-secundary text-lg text-primary-100 md:text-xl md:text-balance'>
+                <p className='font-secundary text-lg text-pretty text-primary-100 md:text-xl md:text-balance'>
                     {description}
                 </p>
             </div>

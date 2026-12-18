@@ -1,6 +1,7 @@
 import About from './components/About';
 import Footer from './components/Footer';
 import Header from './components/Header';
+import Letter from './components/Letter';
 import Presentations from './components/Presentations';
 import Shirts from './components/Shirts';
 import Welcome from './components/Welcome';
@@ -15,6 +16,7 @@ const App = ({ loadingEnd }: AppProps) => {
                 <About />
                 <Presentations />
                 <Shirts />
+                <Letter />
             </main>
             <Footer />
         </div>
