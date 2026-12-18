@@ -1,69 +1,14 @@
 {
-	"files": [
-		{
-			"path": "src/components/About/index.tsx",
-			"bookmarks": [
-				{
-					"line": 1,
-					"column": 0,
-					"label": "Usar foto de terno na frente do IF"
-				},
-				{
-					"line": 17,
-					"column": 0,
-					"label": "Mudar para o passado"
-				}
-			]
-		},
-		{
-			"path": "src/components/Shirts/index.tsx",
-			"bookmarks": [
-				{
-					"line": 66,
-					"column": 0,
-					"label": "Adaptar para scroll vertical"
-				},
-				{
-					"line": 84,
-					"column": 0,
-					"label": "Soluçao temporária"
-				},
-				{
-					"line": 95,
-					"column": 0,
-					"label": "Mudar, muito feio"
-				}
-			]
-		},
-		{
-			"path": "src/App.tsx",
-			"bookmarks": [
-				{
-					"line": 17,
-					"column": 0,
-					"label": "Adicionar sessão final de despedida"
-				}
-			]
-		},
-		{
-			"path": "src/components/Shirts/components/Card.tsx",
-			"bookmarks": [
-				{
-					"line": 41,
-					"column": 0,
-					"label": "Colocar o ano na parte superior do article"
-				}
-			]
-		},
-		{
-			"path": "src/components/Letter/index.tsx",
-			"bookmarks": [
-				{
-					"line": 4,
-					"column": 0,
-					"label": "Despedir-se da turma"
-				}
-			]
-		}
-	]
+    "files": [
+        {
+            "path": "src/components/About/index.tsx",
+            "bookmarks": [
+                {
+                    "line": 1,
+                    "column": 0,
+                    "label": "Usar foto de terno na frente do IF"
+                }
+            ]
+        }
+    ]
 }

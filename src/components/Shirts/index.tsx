@@ -96,6 +96,7 @@ const Shirts = () => {
                     <Shirt {...shirt} />
                 ))}
             </div>
+            <div className='absolute bottom-0 left-0 h-16 w-full bg-linear-to-b from-transparent to-secundary-100'></div>
         </section>
     );
 };

@@ -15,9 +15,9 @@ const About = () => {
             title: 'Turma 2M',
             descriptions: [
                 <p>
-                    Somos a <strong>Turma 2M</strong> de Informática para Internet. Atualmente, estamos no nosso{' '}
-                    <strong>4º e último ano</strong> de ensino médio, o que significa que já sabemos debugar códigos,
-                    mas ainda estamos tentando debugar nossas próprias vidas antes da formatura.
+                    Somos a <strong>2M</strong> de Informática para Internet. Em 2026 nós concluímos o curso, o que
+                    significa que já sabemos debugar códigos, mas ainda estamos tentando debugar nossas próprias vidas
+                    antes da formatura.
                 </p>,
                 <p>
                     Nossa jornada começou em <strong>2023</strong> e hoje somos <strong>29 sobreviventes</strong>. Já

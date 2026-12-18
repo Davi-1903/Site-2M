@@ -10,7 +10,7 @@ const presentations = [
     {
         id: 1,
         title: 'Apresentação de Ginástica',
-        date: '01/01/01',
+        date: '12/12/2023',
         descriptions: [
             <span>
                 A nossa primeira apresentação no <strong>IFRN</strong> foi no <strong>1º ano</strong>, quando no
