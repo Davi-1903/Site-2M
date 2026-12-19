@@ -5,26 +5,35 @@
     "type": "module",
     "scripts": {
         "build": "rsbuild build",
-        "dev": "rsbuild dev --open",
+        "dev": "rsbuild",
         "format": "prettier --write .",
+        "lint": "eslint .",
         "preview": "rsbuild preview"
     },
     "dependencies": {
-        "@tabler/icons-react": "^3.39.0",
-        "animejs": "^4.3.6",
+        "@tabler/icons-react": "^3.59.0",
+        "animejs": "^5.1.0",
         "clsx": "^2.1.1",
-        "react": "^19.2.3",
-        "react-dom": "^19.2.3"
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1"
     },
     "devDependencies": {
-        "@rsbuild/core": "^1.7.1",
-        "@rsbuild/plugin-react": "^1.4.2",
-        "@tailwindcss/postcss": "^4.1.18",
-        "@types/react": "^19.2.7",
-        "@types/react-dom": "^19.2.3",
-        "prettier": "^3.7.3",
-        "prettier-plugin-tailwindcss": "^0.7.2",
-        "tailwindcss": "^4.1.18",
-        "typescript": "^5.9.3"
+        "@eslint/js": "^10.0.1",
+        "@rsbuild/core": "^2.3.10",
+        "@rsbuild/plugin-react": "^2.1.1",
+        "@rsbuild/plugin-tailwindcss": "^2.0.5",
+        "@tailwindcss/postcss": "^4.3.5",
+        "@types/node": "^26.6.11",
+        "@types/react": "^19.3.3",
+        "@types/react-dom": "^19.3.0",
+        "eslint": "^10.12.0",
+        "eslint-plugin-react-hooks": "^7.1.1",
+        "eslint-plugin-react-refresh": "^0.5.7",
+        "globals": "^17.13.0",
+        "prettier": "^3.9.10",
+        "prettier-plugin-tailwindcss": "^0.8.1",
+        "tailwindcss": "^4.3.5",
+        "typescript": "^6.0.3",
+        "typescript-eslint": "^8.71.2"
     }
 }
