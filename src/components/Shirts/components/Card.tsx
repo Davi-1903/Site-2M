@@ -29,7 +29,7 @@ const Shirt = ({ name, image, year, description }: ShirtProps) => {
         <article
             ref={shirtRef}
             className={clsx(
-                'flex w-3xl items-center gap-8 bg-linear-[0deg,transparent,var(--color-secundary-100)_20%,var(--color-secundary-100)_80%,transparent] opacity-0 lg:p-4 lg:py-24',
+                'flex w-full max-w-3xl flex-wrap items-center gap-8 bg-linear-[0deg,transparent,var(--color-secundary-100)_20%,var(--color-secundary-100)_80%,transparent] opacity-0 lg:p-4 lg:py-24',
                 emerge && 'animate-translate-up',
             )}
         >

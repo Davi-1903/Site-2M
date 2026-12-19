@@ -86,12 +86,12 @@ const Shirts = () => {
         >
             <h1 className='mb-22 text-center font-primary text-4xl font-bold text-primary-100 lg:hidden'>Camisas</h1>
             <div
-                className='absolute left-1/2 h-0 w-0.5 bg-linear-to-b from-transparent to-primary-100 to-15%'
+                className='absolute left-1/2 hidden h-0 w-0.5 bg-linear-to-b from-transparent to-primary-100 to-15% md:block'
                 style={{
                     height: `${Math.max(0, scroll + window.innerHeight / 2)}px`,
                 }}
             ></div>
-            <div className='mx-auto flex max-w-400 flex-col items-center gap-8 lg:gap-12'>
+            <div className='mx-auto flex max-w-400 flex-col items-center gap-12'>
                 {shirts.map(shirt => (
                     <Shirt {...shirt} />
                 ))}
