@@ -31,9 +31,9 @@ const Contacts = () => {
         {
             id: 2,
             name: 'Instagram',
-            description: 'Nos acompanhe no Instagram para ficar por dentro de todas as novidade da 2M',
+            description: 'Acompanhe-nos no Instagram para ficar por dentro de todas as novidades da 2M',
             link: 'https://www.instagram.com/infoweb.2023.1/',
-            label: 'Ir para o instragram da turma',
+            label: 'Ir para o Instagram da turma',
             icon: (
                 <IconBrandInstagram
                     size={24}
@@ -43,10 +43,10 @@ const Contacts = () => {
         },
         {
             id: 3,
-            name: 'Tiktok',
-            description: 'Nos acompanhe no Tiktok para ficar por dentro de todas as novidade da 2M',
+            name: 'TikTok',
+            description: 'Acompanhe-nos no TikTok para ficar por dentro de todas as novidades da 2M',
             link: 'https://www.tiktok.com/@infoweb2023.2',
-            label: 'Ir para o tiktok da turma',
+            label: 'Ir para o TikTok da turma',
             icon: (
                 <IconBrandTiktok
                     size={24}

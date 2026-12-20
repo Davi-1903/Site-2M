@@ -28,7 +28,7 @@ const shirts = [
         image: { name: 'Terno esportivo creme | 3º ano', url: Terno3Creme },
         year: '2025',
         description:
-            'Esse é o nosso terno esportivo creme, utilizado durante o 3º ano. Ele representa a evolução do nosso estilo e marca a nossa mudança da identidade da turma',
+            'Esse é o nosso terno esportivo creme, utilizado durante o 3º ano. Ele representa a evolução do nosso estilo e marca a mudança da identidade da turma.',
     },
     {
         id: 4,
@@ -36,15 +36,15 @@ const shirts = [
         image: { name: 'Terno esportivo azul | 3º ano', url: Terno3Azul },
         year: '2025',
         description:
-            'Esse é o nosso terno esportivo azul, utilizado durante o 3º ano. Ele representa a evolução do nosso estilo e marca a nossa mudança da identidade da turma',
+            'Esse é o nosso terno esportivo azul, utilizado durante o 3º ano. Ele representa a evolução do nosso estilo e marca a mudança da identidade da turma.',
     },
     {
         id: 5,
-        name: 'Farda de conluintes',
-        image: { name: 'Farda de conluintes', url: Farda },
+        name: 'Farda de concluintes',
+        image: { name: 'Farda de concluintes', url: Farda },
         year: '2026',
         description:
-            'Essa é a nossa farda de concluintes, utilizada durante o 4º e último ano de nossa jornada. Ela simboliza o inicio de nossa despedida ao IFRN e da nossa turma... 2M...',
+            'Essa é a nossa farda de concluintes, utilizada durante o 4º e último ano da nossa jornada. Ela simboliza o início da nossa despedida do IFRN e da nossa turma... 2M...',
     },
 ];
 

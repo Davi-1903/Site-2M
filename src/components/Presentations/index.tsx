@@ -14,9 +14,9 @@ const presentations = [
         descriptions: [
             <span>
                 A nossa primeira apresentação no <strong>IFRN</strong> foi no <strong>1º ano</strong>, quando no
-                festival de ginástica e dança fizemos apresentações de ginástica sobre filmes. Tivemos piratas com{' '}
-                <strong>Piratas do Caribe</strong>, dançarinos a cantores com <strong>Sing</strong> e princesas e gênios
-                com <strong>Aladin</strong>.
+                festival de ginástica e dança, fizemos apresentações de ginástica sobre filmes. Tivemos piratas com{' '}
+                <strong>Piratas do Caribe</strong>, dançarinos e cantores com <strong>Sing</strong> e princesas e gênios
+                com <strong>Aladdin</strong>.
             </span>,
         ],
         image: Ginastica,
@@ -27,9 +27,9 @@ const presentations = [
         date: '02/09/2024',
         descriptions: [
             <span>
-                No nosso <strong>2º ano</strong> criamos uma peça do absoluto <strong>0</strong>, desde roteiro, locação
-                e figurino. A nossa peça se chama <strong>O silêncio de Grita</strong>, uma peça para a conscientização
-                acerca da violência contra a mulher e combater ditados como "Em briga de marido e mulher não se mete a
+                No nosso <strong>2º ano</strong>, criamos uma peça do zero, desde o roteiro, a cenografia
+                e o figurino. A nossa peça se chama <strong>O silêncio que grita</strong>, uma peça para conscientizar
+                sobre a violência contra a mulher e combater ditados como "Em briga de marido e mulher não se mete a
                 colher"...
             </span>,
         ],
@@ -44,32 +44,32 @@ const presentations = [
                 Ainda no nosso <strong>2º ano</strong> tivemos uma apresentação de dança. Tínhamos que representar
                 ritmos brasileiros, escolhemos <strong>Funk</strong>, <strong>Carimbó</strong> e{' '}
                 <strong>Quadrilha</strong>. Depois de muito ensaio e o dobro de dor de cabeça, nos apresentamos e
-                concluimos assim nossas apresentações no <strong>IFRN</strong>.
+                concluímos assim nossas apresentações no <strong>IFRN</strong>.
             </span>,
         ],
         image: Danca,
     },
     {
         id: 4,
-        title: 'Peça do dia da hispanidad',
+        title: 'Peça do Dia da Hispanidade',
         date: '09/12/2026',
         descriptions: [
             <span>
-                No dia da hispanidad nossa turma apresentou uma peça de teatro de uma família <strong>Cubana</strong>{' '}
-                (nosso país). O <strong>El Muerto Vivente</strong> é uma esquete de comédia feito 100% pela nossa turma
-                e 100% em espanhol e, de acordo com as risadas do público, muito engraçada...
+                No Dia da Hispanidade, nossa turma apresentou uma peça de teatro com uma família <strong>cubana</strong>.{' '}
+                <strong>El Muerto Vivente</strong> é uma esquete de comédia feita 100% pela nossa turma
+                e apresentada 100% em espanhol e, de acordo com as risadas do público, muito engraçada...
             </span>,
         ],
         image: PecaHispanidad,
     },
     {
         id: 5,
-        title: 'Dança do dia da hispanidad',
+        title: 'Dança do Dia da Hispanidade',
         date: '09/12/2026',
         descriptions: [
             <span>
-                No dia da hispanidad nossa turma apresentou uma dança de um país <strong>Hispânico</strong> (nosso
-                país). A nossa dança foi a <strong>Salsa</strong>, uma dança espanhola muito famosa.
+                No Dia da Hispanidade, nossa turma apresentou uma dança inspirada em um país <strong>hispânico</strong>.
+                A nossa dança foi a <strong>Salsa</strong>, uma dança latina muito famosa.
             </span>,
         ],
         image: DancaHispanidad,

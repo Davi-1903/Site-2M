@@ -15,7 +15,7 @@ const About = () => {
             title: 'Turma 2M',
             descriptions: [
                 <p>
-                    Somos a <strong>2M</strong> de Informática para Internet. Em 2026 nós concluímos o curso, o que
+                    Somos a <strong>2M</strong> de Informática para Internet. Em 2026, nós concluímos o curso, o que
                     significa que já sabemos debugar códigos, mas ainda estamos tentando debugar nossas próprias vidas
                     antes da formatura.
                 </p>,
@@ -79,11 +79,11 @@ const About = () => {
                     >
                         <strong>Banquinho</strong>
                     </a>
-                    , a nossa logo. Ela foi criada em 2025, fruto de um projeto na plataforma <strong>Github</strong> e
-                    mantido pelos alunos da nossa turma. Este projeto é um repositório feito para salvar todos que
-                    passam sufoco ao estudar para matérias técnicas. Mas por que um gato em um banco? Bom, são 2
-                    motivos. Primeiro: é uma junção, o banco (banco de códigos, resumos, etc) com o gatinho (mascote da
-                    plataforma, na verdade é um híbrido...); Segundo: é muito fofo.
+                    , a nossa logo. Ela foi criada em 2025, fruto de um projeto na plataforma <strong>GitHub</strong> e
+                    mantida pelos alunos da nossa turma. Este projeto é um repositório criado para ajudar quem passa
+                    sufoco ao estudar matérias técnicas. Mas por que um gato em um banco? Bom, são dois motivos.
+                    Primeiro: é uma junção do banco (banco de códigos, resumos etc.) com o gatinho (mascote da plataforma,
+                    na verdade um híbrido); segundo: é muito fofo.
                 </p>,
             ],
             image: Banquinho,
@@ -93,16 +93,17 @@ const About = () => {
             title: 'Viagem',
             descriptions: [
                 <p>
-                    Viagem do 4º ano, um dos momentos mais aguardados e ao mesmo tempo o mais evitados. Afinal, se a
-                    viagem ocorria apenas no final do curso, então tudo acabaria... Visitamos o Centro Cultural
+                    A viagem do 4º ano foi um dos momentos mais aguardados e, ao mesmo tempo, um dos mais difíceis de
+                    encarar. Afinal, por ocorrer apenas no final do curso, parecia que tudo estava acabando...
+                    Visitamos o Centro Cultural
                     Trampolim da Vitória (<strong>CCTV</strong>), depois o Centro de Lançamento da Barreira do Inferno (
                     <strong>CLBI</strong>), o Instituto do Cérebro (<strong>IC</strong>), o Instituto Metrópole Digital
-                    (<strong>IMD</strong>) e por último o Museu de Ciências Morfológicas. Foram 2 dias de aprendizado e
-                    várias dores de cabeça ao professores responsáveis.
+                    (<strong>IMD</strong>) e, por fim, o Museu de Ciências Morfológicas. Foram 2 dias de aprendizado e
+                    várias dores de cabeça aos professores responsáveis.
                 </p>,
                 <p>
-                    Foi simplesmente incrível, nos divertimos ao extremo e também foi o marco para o inicio do fim...
-                    (aqui eu chorei escrevendo). Por isso, essas foram algumas das memórias mais felizes dos nosso 4
+                    Foi simplesmente incrível. Nos divertimos ao extremo e também marcamos o início do fim...
+                    (aqui eu chorei escrevendo). Por isso, estas foram algumas das memórias mais felizes dos nossos 4
                     anos de <strong>IF</strong>, mas vamos chorar ao lembrar...
                 </p>,
             ],

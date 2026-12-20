@@ -1,3 +1,3 @@
 # InfoWeb 2M
 
-Site para da turma de **informática para internet 4º ano - 2M**.
+Site da turma de **Informática para Internet do 4º ano - 2M**.
