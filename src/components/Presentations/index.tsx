@@ -27,10 +27,9 @@ const presentations = [
         date: '02/09/2024',
         descriptions: [
             <span>
-                No nosso <strong>2º ano</strong>, criamos uma peça do zero, desde o roteiro, a cenografia
-                e o figurino. A nossa peça se chama <strong>O silêncio que grita</strong>, uma peça para conscientizar
-                sobre a violência contra a mulher e combater ditados como "Em briga de marido e mulher não se mete a
-                colher"...
+                No nosso <strong>2º ano</strong>, criamos uma peça do zero, desde o roteiro, a cenografia e o figurino.
+                A nossa peça se chama <strong>O silêncio que grita</strong>, uma peça para conscientizar sobre a
+                violência contra a mulher e combater ditados como "Em briga de marido e mulher não se mete a colher"...
             </span>,
         ],
         image: Peca,
@@ -55,9 +54,9 @@ const presentations = [
         date: '09/12/2026',
         descriptions: [
             <span>
-                No Dia da Hispanidade, nossa turma apresentou uma peça de teatro com uma família <strong>cubana</strong>.{' '}
-                <strong>El Muerto Vivente</strong> é uma esquete de comédia feita 100% pela nossa turma
-                e apresentada 100% em espanhol e, de acordo com as risadas do público, muito engraçada...
+                No Dia da Hispanidade, nossa turma apresentou uma peça de teatro com uma família <strong>cubana</strong>
+                . <strong>El Muerto Vivente</strong> é uma esquete de comédia feita 100% pela nossa turma e apresentada
+                100% em espanhol e, de acordo com as risadas do público, muito engraçada...
             </span>,
         ],
         image: PecaHispanidad,

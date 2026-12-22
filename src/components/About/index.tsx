@@ -82,8 +82,8 @@ const About = () => {
                     , a nossa logo. Ela foi criada em 2025, fruto de um projeto na plataforma <strong>GitHub</strong> e
                     mantida pelos alunos da nossa turma. Este projeto é um repositório criado para ajudar quem passa
                     sufoco ao estudar matérias técnicas. Mas por que um gato em um banco? Bom, são dois motivos.
-                    Primeiro: é uma junção do banco (banco de códigos, resumos etc.) com o gatinho (mascote da plataforma,
-                    na verdade um híbrido); segundo: é muito fofo.
+                    Primeiro: é uma junção do banco (banco de códigos, resumos etc.) com o gatinho (mascote da
+                    plataforma, na verdade um híbrido); segundo: é muito fofo.
                 </p>,
             ],
             image: Banquinho,
@@ -94,17 +94,16 @@ const About = () => {
             descriptions: [
                 <p>
                     A viagem do 4º ano foi um dos momentos mais aguardados e, ao mesmo tempo, um dos mais difíceis de
-                    encarar. Afinal, por ocorrer apenas no final do curso, parecia que tudo estava acabando...
-                    Visitamos o Centro Cultural
-                    Trampolim da Vitória (<strong>CCTV</strong>), depois o Centro de Lançamento da Barreira do Inferno (
-                    <strong>CLBI</strong>), o Instituto do Cérebro (<strong>IC</strong>), o Instituto Metrópole Digital
-                    (<strong>IMD</strong>) e, por fim, o Museu de Ciências Morfológicas. Foram 2 dias de aprendizado e
-                    várias dores de cabeça aos professores responsáveis.
+                    encarar. Afinal, por ocorrer apenas no final do curso, parecia que tudo estava acabando... Visitamos
+                    o Centro Cultural Trampolim da Vitória (<strong>CCTV</strong>), depois o Centro de Lançamento da
+                    Barreira do Inferno (<strong>CLBI</strong>), o Instituto do Cérebro (<strong>IC</strong>), o
+                    Instituto Metrópole Digital (<strong>IMD</strong>) e, por fim, o Museu de Ciências Morfológicas.
+                    Foram 2 dias de aprendizado e várias dores de cabeça aos professores responsáveis.
                 </p>,
                 <p>
-                    Foi simplesmente incrível. Nos divertimos ao extremo e também marcamos o início do fim...
-                    (aqui eu chorei escrevendo). Por isso, estas foram algumas das memórias mais felizes dos nossos 4
-                    anos de <strong>IF</strong>, mas vamos chorar ao lembrar...
+                    Foi simplesmente incrível. Nos divertimos ao extremo e também marcamos o início do fim... (aqui eu
+                    chorei escrevendo). Por isso, estas foram algumas das memórias mais felizes dos nossos 4 anos de{' '}
+                    <strong>IF</strong>, mas vamos chorar ao lembrar...
                 </p>,
             ],
             image: Viagem,

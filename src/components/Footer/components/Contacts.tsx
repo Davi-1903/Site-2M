@@ -60,20 +60,20 @@ const Contacts = () => {
         <div className='col-span-2 col-start-1'>
             <ul className='flex w-fit justify-between gap-6 not-sm:mx-auto sm:w-full'>
                 {contacts.map(contact => (
-                    <a
-                        key={contact.id}
-                        href={contact.link}
-                        target='_blank'
-                    >
-                        <li>
+                    <li>
+                        <a
+                            key={contact.id}
+                            href={contact.link}
+                            target='_blank'
+                        >
                             <button
                                 className='group relative cursor-pointer rounded-xl border-2 border-primary-100 p-2 transition-colors duration-300 hover:bg-primary-100'
                                 aria-label={contact.label}
                             >
                                 {contact.icon}
                             </button>
-                        </li>
-                    </a>
+                        </a>
+                    </li>
                 ))}
             </ul>
         </div>
